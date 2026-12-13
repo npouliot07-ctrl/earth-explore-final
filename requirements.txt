@@ -1,0 +1,11 @@
+# EARTH EXPLORE - Python 3.10+
+panda3d>=1.10.14        # 3D engine, audio (OpenAL), GUI
+panda3d-gltf>=1.2       # GLB/GLTF model loading (optional model overrides)
+numpy>=1.24
+scipy>=1.10             # audio synthesis (tools/generate_audio.py, compose_*.py)
+matplotlib>=3.7         # live analytics charts
+pillow>=10.0            # procedural UI graphics
+pytest>=7.0             # tests
+# Only for re-making / checking the audio (tools/compose_music.py, compose_soundscapes.py, analyse_audio.py):
+pyloudnorm>=0.1
+soundfile>=0.12

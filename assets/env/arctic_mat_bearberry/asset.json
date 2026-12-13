@@ -1,0 +1,34 @@
+{
+  "id": "arctic_mat_bearberry",
+  "name": "Bearberry mat",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE by tools/envgen (procedural, Blender) - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "normal": "normal.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "triangles": 1740,
+      "size_m": [
+        1.86,
+        1.642,
+        0.189
+      ],
+      "glb": "lod0.glb"
+    },
+    {
+      "file": "lod1.bam",
+      "triangles": 609,
+      "size_m": [
+        1.867,
+        1.653,
+        0.184
+      ],
+      "glb": "lod1.glb"
+    }
+  ],
+  "foliage": true
+}

@@ -1,0 +1,33 @@
+{
+  "id": "reef_starfish",
+  "name": "Sea star",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE by tools/envgen (procedural, Blender) - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "normal": "normal.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "triangles": 600,
+      "size_m": [
+        0.301,
+        0.298,
+        0.046
+      ],
+      "glb": "lod0.glb"
+    },
+    {
+      "file": "lod1.bam",
+      "triangles": 210,
+      "size_m": [
+        0.301,
+        0.293,
+        0.046
+      ],
+      "glb": "lod1.glb"
+    }
+  ]
+}

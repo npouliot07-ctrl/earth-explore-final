@@ -1,0 +1,33 @@
+{
+  "id": "amazon_branch_b",
+  "name": "Broken dead branch",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE by tools/envgen (procedural, Blender) - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "normal": "normal.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "triangles": 696,
+      "size_m": [
+        1.806,
+        0.78,
+        0.289
+      ],
+      "glb": "lod0.glb"
+    },
+    {
+      "file": "lod1.bam",
+      "triangles": 240,
+      "size_m": [
+        1.805,
+        0.781,
+        0.286
+      ],
+      "glb": "lod1.glb"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "savannah_deadwood_b",
+  "name": "Sun-bleached log",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE by tools/envgen (procedural, Blender) - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "normal": "normal.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "triangles": 1600,
+      "size_m": [
+        3.037,
+        1.588,
+        0.589
+      ],
+      "glb": "lod0.glb"
+    },
+    {
+      "file": "lod1.bam",
+      "triangles": 560,
+      "size_m": [
+        3.033,
+        1.587,
+        0.587
+      ],
+      "glb": "lod1.glb"
+    }
+  ]
+}

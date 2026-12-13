@@ -1,0 +1,13 @@
+{
+  "id": "free_savannah_soil",
+  "name": "Dry savannah soil",
+  "type": "surface",
+  "source": "Generated for ECO EXPLORE with Higgsfield (gpt-image-2 seamless ground photograph); built by tools/free_pack/build_free_pack.py - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "normal": "normal.jpg",
+    "orm": "orm.jpg"
+  },
+  "tile_m": 3.0,
+  "lods": []
+}

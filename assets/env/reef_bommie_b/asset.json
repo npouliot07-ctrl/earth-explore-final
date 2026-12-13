@@ -1,0 +1,33 @@
+{
+  "id": "reef_bommie_b",
+  "name": "Low reef mound",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE by tools/envgen (procedural, Blender) - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "normal": "normal.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "triangles": 5000,
+      "size_m": [
+        4.835,
+        3.868,
+        1.571
+      ],
+      "glb": "lod0.glb"
+    },
+    {
+      "file": "lod1.bam",
+      "triangles": 1750,
+      "size_m": [
+        4.822,
+        3.865,
+        1.578
+      ],
+      "glb": "lod1.glb"
+    }
+  ]
+}

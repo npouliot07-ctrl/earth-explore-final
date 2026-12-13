@@ -1,0 +1,13 @@
+{
+  "id": "arctic_tundra_ground",
+  "name": "Arctic tundra ground",
+  "type": "surface",
+  "source": "Generated for ECO EXPLORE by tools/envgen/ground.py (procedural) - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "normal": "normal.jpg",
+    "orm": "orm.jpg"
+  },
+  "tile_m": 3.2,
+  "lods": []
+}

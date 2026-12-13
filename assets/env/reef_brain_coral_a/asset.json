@@ -1,0 +1,33 @@
+{
+  "id": "reef_brain_coral_a",
+  "name": "Brain coral",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE by tools/envgen (procedural, Blender) - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "normal": "normal.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "triangles": 2400,
+      "size_m": [
+        1.408,
+        1.148,
+        0.789
+      ],
+      "glb": "lod0.glb"
+    },
+    {
+      "file": "lod1.bam",
+      "triangles": 840,
+      "size_m": [
+        1.417,
+        1.149,
+        0.798
+      ],
+      "glb": "lod1.glb"
+    }
+  ]
+}

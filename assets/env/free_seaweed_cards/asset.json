@@ -1,0 +1,15 @@
+{
+  "id": "free_seaweed_cards",
+  "name": "Seaweed",
+  "type": "atlas",
+  "source": "Generated for ECO EXPLORE with Higgsfield (gpt-image-2 seaweed photographs); built by tools/free_pack/build_free_pack.py - original, licence-free",
+  "maps": {
+    "base": "base.png",
+    "orm": "orm.jpg"
+  },
+  "grid": [
+    2,
+    1
+  ],
+  "lods": []
+}

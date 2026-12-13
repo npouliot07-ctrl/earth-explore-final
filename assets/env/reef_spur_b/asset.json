@@ -1,0 +1,33 @@
+{
+  "id": "reef_spur_b",
+  "name": "Reef ledge",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE by tools/envgen (procedural, Blender) - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "normal": "normal.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "triangles": 5000,
+      "size_m": [
+        8.339,
+        4.126,
+        2.297
+      ],
+      "glb": "lod0.glb"
+    },
+    {
+      "file": "lod1.bam",
+      "triangles": 1750,
+      "size_m": [
+        8.325,
+        4.132,
+        2.297
+      ],
+      "glb": "lod1.glb"
+    }
+  ]
+}

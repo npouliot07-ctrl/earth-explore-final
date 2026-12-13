@@ -1,0 +1,573 @@
+{
+  "id": "arctic",
+  "order": 3,
+  "name": "Arctic Tundra",
+  "region": "Northern Canada \u00b7 Nunavut",
+  "location": {
+    "lat": 66.5,
+    "lon": -97.0
+  },
+  "tagline": "A treeless land of permafrost and long shadows, where life crowds into a short, brilliant summer.",
+  "description": "Low mosses, lichens and dwarf shrubs over permanently frozen ground. Summer lasts barely two months, yet the tundra fills with breeding birds and grazing herds.",
+  "world_size": 120,
+  "grid_cells": 24,
+  "water": {
+    "type": "coast",
+    "line": 34,
+    "amplitude": 6
+  },
+  "default_temperature": 8,
+  "temperature_range": [
+    -20,
+    30
+  ],
+  "reference": {
+    "biodiversity_score": 4.2,
+    "avg_temperature": "\u221212\u00b0C",
+    "climate": "Polar \u00b7 50\u201360 day growing season",
+    "rainfall": "150\u2013250 mm / year",
+    "area": "Tundra \u2248 10% of Earth's land",
+    "key_species_figure": "1,700",
+    "key_species_label": "plant species",
+    "meters": {
+      "Temperature": [
+        1,
+        "Frigid"
+      ],
+      "Vegetation": [
+        2,
+        "Sparse"
+      ],
+      "Predators": [
+        3,
+        "Moderate"
+      ]
+    },
+    "facts": [
+      "Below the thin active layer the ground stays frozen all year - permafrost can be hundreds of metres deep.",
+      "Lemming populations famously boom and crash on cycles of roughly three to five years.",
+      "The Arctic is warming around three to four times faster than the global average."
+    ],
+    "sources": [
+      "NSIDC \u2013 Frozen ground & permafrost",
+      "Rantanen et al. (2022) Communications Earth & Environment",
+      "UC Museum of Paleontology \u2013 The tundra biome"
+    ]
+  },
+  "visual": {
+    "accent": [
+      0.62,
+      0.8,
+      0.95
+    ],
+    "sky_top": [
+      0.24,
+      0.37,
+      0.55
+    ],
+    "sky_horizon": [
+      0.86,
+      0.84,
+      0.82
+    ],
+    "fog_color": [
+      0.78,
+      0.79,
+      0.8
+    ],
+    "fog_density": 0.0048,
+    "sun_color": [
+      1.0,
+      0.88,
+      0.74
+    ],
+    "sun_hpr": [
+      120,
+      -14,
+      0
+    ],
+    "sun_strength": 1.25,
+    "ambient": [
+      0.55,
+      0.58,
+      0.64
+    ],
+    "ground": [
+      [
+        0.36,
+        0.38,
+        0.3
+      ],
+      [
+        0.84,
+        0.87,
+        0.9
+      ],
+      [
+        0.48,
+        0.49,
+        0.47
+      ]
+    ],
+    "terrain_height": 4.0,
+    "terrain_scale": 0.03,
+    "snow": 0.5,
+    "water_color": [
+      0.07,
+      0.16,
+      0.21,
+      0.92
+    ],
+    "water_level": -0.6,
+    "vegetation": [
+      {
+        "type": "tundra_shrub",
+        "count": 260
+      },
+      {
+        "type": "lichen",
+        "count": 420
+      }
+    ],
+    "rocks": 55,
+    "ice_floes": 18,
+    "particles": [
+      {
+        "type": "snow",
+        "count": 520
+      }
+    ],
+    "light_rays": false,
+    "camera": {
+      "pitch": 16,
+      "dist": 34
+    },
+    "wind": {
+      "strength": 0.13,
+      "speed": 2.0,
+      "turbulence": 0.45,
+      "dir_deg": 200
+    },
+    "horizon_hills": {
+      "style": "mountains",
+      "radius": [
+        260,
+        620
+      ],
+      "height": [
+        10,
+        80
+      ],
+      "color": [
+        0.36,
+        0.37,
+        0.41
+      ],
+      "snow_line": 0.22,
+      "massifs": 5,
+      "snow_color": [
+        0.8,
+        0.84,
+        0.91
+      ],
+      "haze": 0.5,
+      "rugged": 0.75
+    },
+    "exposure": 1.0,
+    "saturation": 0.95,
+    "sky_light": 1.05,
+    "ground_bounce": 0.9,
+    "cinematic": {
+      "tone_mapping": "agx",
+      "punch": 0.45,
+      "exposure": 1.15,
+      "environment_strength": 1.0,
+      "environment": {
+        "sky": 1.0,
+        "glow": 1.2,
+        "ground_sun": 0.8
+      },
+      "fog": {
+        "sun_glow": 0.6,
+        "sun_color": [
+          1.0,
+          0.86,
+          0.7
+        ],
+        "height_falloff": 5.0,
+        "base_height": 0.0
+      },
+      "post": {
+        "ao": 0.5,
+        "ao_radius": 0.8,
+        "bloom": 0.35,
+        "bloom_threshold": 0.8,
+        "shafts": 0.0,
+        "contrast": 0.3,
+        "saturation": 0.95,
+        "split_tone": 0.14,
+        "vignette": 0.3
+      }
+    },
+    "relief": 7.0,
+    "relief_scale": 0.008,
+    "relief_ridges": 0.5,
+    "relief_shore": 30.0
+  },
+  "audio": {
+    "ambient": "arctic",
+    "music": "ice"
+  },
+  "producer": {
+    "name": "Lichen & sedges",
+    "growth_rate": 0.24,
+    "capacity": 34,
+    "temp_optimum": 10,
+    "temp_tolerance": 6
+  },
+  "chapters": [
+    {
+      "title": "Location",
+      "body": "The Canadian Arctic tundra spreads north of the tree line, across Nunavut and the Northwest Territories to the Arctic Ocean.",
+      "narration": "arctic_intro_1"
+    },
+    {
+      "title": "Climate",
+      "body": "Winters reach \u221230\u00b0C and colder. Summer brings near-constant daylight, but temperatures rarely climb above 12\u00b0C.",
+      "narration": "arctic_intro_2"
+    },
+    {
+      "title": "Biodiversity",
+      "body": "Few species, but many individuals: vast caribou herds, millions of nesting birds and cycling populations of lemmings.",
+      "narration": "arctic_intro_3"
+    },
+    {
+      "title": "Food web",
+      "body": "Lichen and sedges feed lemmings, hares and caribou. Arctic foxes, snowy owls and wolves depend on them in turn.",
+      "narration": "arctic_intro_4"
+    },
+    {
+      "title": "Relationships",
+      "body": "When lemmings boom, owls raise large broods and foxes thrive; when lemmings crash, the predators struggle.",
+      "narration": "arctic_intro_5"
+    }
+  ],
+  "narration": {
+    "intro": [
+      {
+        "id": "arctic_intro_1",
+        "text": "North of the last trees in Canada, the land opens into tundra. It runs, almost unbroken, all the way to the frozen shores of the Arctic Ocean."
+      },
+      {
+        "id": "arctic_intro_2",
+        "text": "For most of the year, this is a world of darkness and deep cold. Then, for a few short weeks, the sun barely sets at all."
+      },
+      {
+        "id": "arctic_intro_3",
+        "text": "Only the toughest species survive here. But those that do can appear in astonishing numbers, from great caribou herds to millions of nesting birds."
+      },
+      {
+        "id": "arctic_intro_4",
+        "text": "Lichen and low sedges are the foundation. They feed the lemmings, hares and caribou, which in turn feed the fox, the owl and the wolf."
+      },
+      {
+        "id": "arctic_intro_5",
+        "text": "Here, the fortunes of predators rise and fall with their prey. In a good lemming year, snowy owls raise twice as many chicks."
+      }
+    ],
+    "environment": {
+      "id": "arctic_env",
+      "text": "This is the brief Arctic summer. The snow has retreated just enough for the lichen to grow, and every animal is racing to eat and breed before winter returns."
+    },
+    "lab": {
+      "id": "arctic_lab",
+      "text": "The Arctic is warming faster than almost anywhere on Earth. Raise the temperature, and see which species can adapt, and which cannot."
+    },
+    "species": {
+      "lemming": {
+        "id": "arctic_sp_lemming",
+        "text": "The brown lemming is small but vital. Its numbers rise and crash over a few years, and much of the tundra food web rises and falls with it."
+      },
+      "hare": {
+        "id": "arctic_sp_hare",
+        "text": "The Arctic hare keeps a thick coat of white fur, and can sprint on its hind legs, almost like a kangaroo, to escape a predator."
+      },
+      "caribou": {
+        "id": "arctic_sp_caribou",
+        "text": "Caribou make some of the longest land migrations on Earth. Their wide hooves act like snowshoes, and like shovels to dig for lichen."
+      },
+      "fox": {
+        "id": "arctic_sp_fox",
+        "text": "The Arctic fox can survive temperatures below minus forty. It hears lemmings moving beneath the snow, then pounces straight down."
+      },
+      "owl": {
+        "id": "arctic_sp_owl",
+        "text": "The snowy owl hunts by day during the endless Arctic summer. A single owl may eat more than a thousand lemmings in a year."
+      },
+      "wolf": {
+        "id": "arctic_sp_wolf",
+        "text": "Arctic wolves hunt in packs across huge territories, following the caribou herds and testing them for the weak or slow."
+      }
+    }
+  },
+  "species": [
+    {
+      "id": "lemming",
+      "name": "Brown Lemming",
+      "scientific_name": "Lemmus trimucronatus",
+      "role": "herbivore",
+      "zone": "land",
+      "speed": 10,
+      "sight": 8,
+      "max_energy": 40,
+      "metabolism": 3.5,
+      "bite": 10,
+      "prey_energy": 30,
+      "maturity_age": 6,
+      "max_age": 45,
+      "reproduce_energy": 28,
+      "reproduce_cooldown": 6,
+      "litter_size": 3,
+      "temp_optimum": 6,
+      "temp_tolerance": 8,
+      "water_need": 0.3,
+      "initial_count": 30,
+      "max_population": 90,
+      "body": "rodent",
+      "color": [
+        0.55,
+        0.4,
+        0.26
+      ],
+      "accent": [
+        0.32,
+        0.22,
+        0.14
+      ],
+      "scale": 0.35,
+      "info": {
+        "status": "Least Concern",
+        "diet": "Sedges, grasses and mosses",
+        "size": "12\u201315 cm",
+        "fact": "Stays active all winter in tunnels beneath the snow."
+      }
+    },
+    {
+      "id": "hare",
+      "name": "Arctic Hare",
+      "scientific_name": "Lepus arcticus",
+      "role": "herbivore",
+      "zone": "land",
+      "speed": 20,
+      "sight": 12,
+      "max_energy": 70,
+      "metabolism": 5,
+      "bite": 15,
+      "prey_energy": 55,
+      "maturity_age": 10,
+      "max_age": 80,
+      "reproduce_energy": 50,
+      "reproduce_cooldown": 10,
+      "litter_size": 2,
+      "temp_optimum": 4,
+      "temp_tolerance": 9,
+      "water_need": 0.2,
+      "initial_count": 16,
+      "max_population": 50,
+      "body": "hare",
+      "color": [
+        0.95,
+        0.95,
+        0.94
+      ],
+      "accent": [
+        0.15,
+        0.15,
+        0.15
+      ],
+      "scale": 0.5,
+      "info": {
+        "status": "Least Concern",
+        "diet": "Woody plants, mosses, lichens",
+        "size": "55\u201370 cm",
+        "fact": "Can reach about 60 km/h when fleeing."
+      }
+    },
+    {
+      "id": "caribou",
+      "name": "Caribou",
+      "scientific_name": "Rangifer tarandus",
+      "role": "herbivore",
+      "zone": "land",
+      "speed": 16,
+      "sight": 15,
+      "max_energy": 140,
+      "metabolism": 8,
+      "bite": 26,
+      "prey_energy": 120,
+      "maturity_age": 14,
+      "max_age": 140,
+      "reproduce_energy": 95,
+      "reproduce_cooldown": 15,
+      "litter_size": 1,
+      "defense": 0.4,
+      "temp_optimum": 4,
+      "temp_tolerance": 8,
+      "water_need": 0.3,
+      "initial_count": 14,
+      "max_population": 40,
+      "body": "deer",
+      "color": [
+        0.48,
+        0.4,
+        0.32
+      ],
+      "accent": [
+        0.85,
+        0.83,
+        0.78
+      ],
+      "scale": 1.05,
+      "info": {
+        "status": "Vulnerable",
+        "diet": "Lichens, sedges, willow leaves",
+        "size": "1.2\u20132.2 m long",
+        "fact": "Both males and females grow antlers."
+      }
+    },
+    {
+      "id": "fox",
+      "name": "Arctic Fox",
+      "scientific_name": "Vulpes lagopus",
+      "role": "carnivore",
+      "zone": "land",
+      "diet": [
+        "lemming",
+        "hare"
+      ],
+      "speed": 20,
+      "sight": 16,
+      "max_energy": 90,
+      "metabolism": 3.5,
+      "prey_energy": 60,
+      "maturity_age": 14,
+      "max_age": 110,
+      "reproduce_energy": 62,
+      "reproduce_cooldown": 18,
+      "litter_size": 2,
+      "catch_chance": 0.5,
+      "temp_optimum": 2,
+      "temp_tolerance": 10,
+      "water_need": 0.2,
+      "initial_count": 6,
+      "max_population": 16,
+      "body": "fox",
+      "color": [
+        0.93,
+        0.93,
+        0.92
+      ],
+      "accent": [
+        0.2,
+        0.2,
+        0.22
+      ],
+      "scale": 0.6,
+      "info": {
+        "status": "Least Concern",
+        "diet": "Lemmings, voles, birds, carrion",
+        "size": "50\u201365 cm + tail",
+        "fact": "Has fur on the soles of its feet."
+      }
+    },
+    {
+      "id": "owl",
+      "name": "Snowy Owl",
+      "scientific_name": "Bubo scandiacus",
+      "role": "carnivore",
+      "zone": "air",
+      "diet": [
+        "lemming"
+      ],
+      "speed": 28,
+      "sight": 22,
+      "max_energy": 80,
+      "metabolism": 3.0,
+      "prey_energy": 50,
+      "maturity_age": 14,
+      "max_age": 120,
+      "reproduce_energy": 55,
+      "reproduce_cooldown": 18,
+      "litter_size": 2,
+      "catch_chance": 0.5,
+      "temp_optimum": 2,
+      "temp_tolerance": 10,
+      "water_need": 0.1,
+      "initial_count": 4,
+      "max_population": 10,
+      "body": "owl",
+      "color": [
+        0.96,
+        0.96,
+        0.95
+      ],
+      "accent": [
+        0.2,
+        0.18,
+        0.16
+      ],
+      "scale": 0.55,
+      "info": {
+        "status": "Vulnerable",
+        "diet": "Mostly lemmings",
+        "size": "Wingspan 1.3\u20131.5 m",
+        "fact": "Clutch size depends on how many lemmings are available."
+      }
+    },
+    {
+      "id": "wolf",
+      "name": "Arctic Wolf",
+      "scientific_name": "Canis lupus arctos",
+      "role": "carnivore",
+      "zone": "land",
+      "diet": [
+        "caribou",
+        "hare"
+      ],
+      "speed": 21,
+      "sight": 20,
+      "max_energy": 150,
+      "metabolism": 4.5,
+      "prey_energy": 110,
+      "maturity_age": 20,
+      "max_age": 150,
+      "reproduce_energy": 105,
+      "reproduce_cooldown": 22,
+      "litter_size": 2,
+      "catch_chance": 0.45,
+      "temp_optimum": 0,
+      "temp_tolerance": 12,
+      "water_need": 0.3,
+      "initial_count": 4,
+      "max_population": 10,
+      "body": "wolf",
+      "color": [
+        0.88,
+        0.87,
+        0.84
+      ],
+      "accent": [
+        0.55,
+        0.53,
+        0.5
+      ],
+      "scale": 0.95,
+      "info": {
+        "status": "Least Concern (grey wolf)",
+        "diet": "Caribou, muskox, hares",
+        "size": "1.0\u20131.5 m + tail",
+        "fact": "Packs can roam territories of more than 2,000 km\u00b2."
+      }
+    }
+  ]
+}

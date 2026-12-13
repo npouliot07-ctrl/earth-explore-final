@@ -1,0 +1,33 @@
+{
+  "id": "savannah_termite_mound_b",
+  "name": "Small termite mound",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE by tools/envgen (procedural, Blender) - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "normal": "normal.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "triangles": 2200,
+      "size_m": [
+        1.8,
+        1.522,
+        1.777
+      ],
+      "glb": "lod0.glb"
+    },
+    {
+      "file": "lod1.bam",
+      "triangles": 770,
+      "size_m": [
+        1.799,
+        1.521,
+        1.782
+      ],
+      "glb": "lod1.glb"
+    }
+  ]
+}

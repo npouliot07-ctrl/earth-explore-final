@@ -1,0 +1,83 @@
+{
+  "id": "free_dragon_tree",
+  "name": "Dragon tree (Dracaena)",
+  "type": "3dplant",
+  "foliage": true,
+  "source": "Generated for ECO EXPLORE with Higgsfield (gpt-image-2 leaf photograph); built by tools/free_pack/build_free_pack.py - original, licence-free",
+  "maps": {
+    "base": "base.png",
+    "orm": "orm.jpg"
+  },
+  "variants": [
+    {
+      "variant": "A",
+      "lods": [
+        {
+          "file": "varA_lod0.bam",
+          "glb": "varA_lod0.glb",
+          "triangles": 402,
+          "size_m": [
+            2.798,
+            3.007,
+            4.269
+          ]
+        },
+        {
+          "file": "varA_lod1.bam",
+          "glb": "varA_lod1.glb",
+          "triangles": 146,
+          "size_m": [
+            2.844,
+            3.314,
+            4.304
+          ]
+        },
+        {
+          "file": "varA_lod2.bam",
+          "glb": "varA_lod2.glb",
+          "triangles": 100,
+          "size_m": [
+            2.187,
+            2.938,
+            4.34
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "B",
+      "lods": [
+        {
+          "file": "varB_lod0.bam",
+          "glb": "varB_lod0.glb",
+          "triangles": 402,
+          "size_m": [
+            2.797,
+            2.792,
+            3.997
+          ]
+        },
+        {
+          "file": "varB_lod1.bam",
+          "glb": "varB_lod1.glb",
+          "triangles": 146,
+          "size_m": [
+            2.66,
+            3.2,
+            3.979
+          ]
+        },
+        {
+          "file": "varB_lod2.bam",
+          "glb": "varB_lod2.glb",
+          "triangles": 100,
+          "size_m": [
+            2.05,
+            2.907,
+            3.994
+          ]
+        }
+      ]
+    }
+  ]
+}

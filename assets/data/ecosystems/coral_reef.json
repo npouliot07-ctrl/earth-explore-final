@@ -1,0 +1,527 @@
+{
+  "id": "coral_reef",
+  "order": 4,
+  "name": "Coral Reef",
+  "region": "Australia \u00b7 Great Barrier Reef",
+  "location": {
+    "lat": -18.3,
+    "lon": 147.7
+  },
+  "tagline": "The rainforests of the sea: less than one percent of the ocean floor, home to around a quarter of all marine species.",
+  "description": "Living limestone cities built by tiny coral polyps in partnership with algae, sheltering an enormous diversity of fish, turtles and invertebrates.",
+  "world_size": 110,
+  "grid_cells": 22,
+  "water": {
+    "type": "all"
+  },
+  "default_temperature": 27,
+  "temperature_range": [
+    20,
+    34
+  ],
+  "reference": {
+    "biodiversity_score": 9.4,
+    "avg_temperature": "24\u201329\u00b0C water",
+    "climate": "Tropical marine",
+    "rainfall": "Clear, shallow, sunlit water",
+    "area": "GBR Marine Park \u2248 344,400 km\u00b2",
+    "key_species_figure": "1,500+",
+    "key_species_label": "fish species on the GBR",
+    "meters": {
+      "Temperature": [
+        5,
+        "Warm"
+      ],
+      "Vegetation": [
+        6,
+        "Rich"
+      ],
+      "Predators": [
+        4,
+        "Moderate"
+      ]
+    },
+    "facts": [
+      "Reefs cover less than 1% of the ocean floor but support around 25% of marine species.",
+      "Corals bleach when water stays roughly 1\u00b0C above the usual summer maximum for several weeks.",
+      "Parrotfish grind up dead coral as they feed - much of a reef's white sand passes through them."
+    ],
+    "sources": [
+      "Great Barrier Reef Marine Park Authority",
+      "NOAA Coral Reef Watch",
+      "NOAA Ocean Service"
+    ]
+  },
+  "visual": {
+    "accent": [
+      0.36,
+      0.78,
+      0.9
+    ],
+    "underwater": true,
+    "sky_top": [
+      0.05,
+      0.22,
+      0.38
+    ],
+    "sky_horizon": [
+      0.1,
+      0.4,
+      0.55
+    ],
+    "fog_color": [
+      0.12,
+      0.42,
+      0.56
+    ],
+    "fog_density": 0.012,
+    "sun_color": [
+      1.0,
+      0.96,
+      0.9
+    ],
+    "sun_hpr": [
+      20,
+      -70,
+      0
+    ],
+    "sun_strength": 1.6,
+    "ambient": [
+      0.48,
+      0.58,
+      0.62
+    ],
+    "ground": [
+      [
+        0.82,
+        0.78,
+        0.64
+      ],
+      [
+        0.72,
+        0.68,
+        0.55
+      ],
+      [
+        0.45,
+        0.44,
+        0.4
+      ]
+    ],
+    "terrain_height": 4.5,
+    "terrain_scale": 0.03,
+    "water_color": [
+      0.25,
+      0.55,
+      0.7,
+      0.35
+    ],
+    "water_level": 16,
+    "vegetation": [
+      {
+        "type": "branch_coral",
+        "count": 130
+      },
+      {
+        "type": "brain_coral",
+        "count": 80
+      },
+      {
+        "type": "fan_coral",
+        "count": 60
+      },
+      {
+        "type": "kelp",
+        "count": 80
+      },
+      {
+        "type": "table_coral",
+        "count": 30
+      }
+    ],
+    "rocks": 45,
+    "particles": [
+      {
+        "type": "plankton",
+        "count": 380
+      },
+      {
+        "type": "bubbles",
+        "count": 60
+      }
+    ],
+    "light_rays": true,
+    "camera": {
+      "pitch": 12,
+      "dist": 28
+    },
+    "exposure": 1.05,
+    "saturation": 1.0,
+    "sky_light": 1.0,
+    "ground_bounce": 0.7,
+    "wind": {
+      "strength": 0.12,
+      "speed": 0.55,
+      "turbulence": 0.15,
+      "dir_deg": 70
+    },
+    "reef_terraces": 2.4
+  },
+  "audio": {
+    "ambient": "reef",
+    "music": "deep"
+  },
+  "producer": {
+    "name": "Algae & coral",
+    "growth_rate": 0.32,
+    "capacity": 40,
+    "temp_optimum": 27,
+    "temp_tolerance": 4,
+    "stress_above": 29.5,
+    "stress_rate": 0.6
+  },
+  "chapters": [
+    {
+      "title": "Location",
+      "body": "The Great Barrier Reef runs for more than 2,300 km along the coast of Queensland, Australia - the largest reef system on Earth.",
+      "narration": "coral_reef_intro_1"
+    },
+    {
+      "title": "Climate",
+      "body": "Warm, clear, shallow water between about 24 and 29\u00b0C. Corals live close to their upper temperature limit.",
+      "narration": "coral_reef_intro_2"
+    },
+    {
+      "title": "Biodiversity",
+      "body": "Thousands of individual reefs support more than 1,500 species of fish, six of the world's seven sea turtle species and hundreds of corals.",
+      "narration": "coral_reef_intro_3"
+    },
+    {
+      "title": "Food web",
+      "body": "Algae and the coral's own partner algae capture sunlight. Grazing fish and turtles eat algae; groupers and reef sharks hunt the grazers.",
+      "narration": "coral_reef_intro_4"
+    },
+    {
+      "title": "Relationships",
+      "body": "Grazers keep fast-growing algae from smothering coral; predators keep grazers in check. Remove either, and the reef shifts.",
+      "narration": "coral_reef_intro_5"
+    }
+  ],
+  "narration": {
+    "intro": [
+      {
+        "id": "coral_reef_intro_1",
+        "text": "Off the coast of north-eastern Australia lies the largest structure ever built by living things. The Great Barrier Reef can be seen from space."
+      },
+      {
+        "id": "coral_reef_intro_2",
+        "text": "Reef-building corals need warm, clear, sunlit water. But they already live close to their limit, and a few degrees can be the difference between life and death."
+      },
+      {
+        "id": "coral_reef_intro_3",
+        "text": "Coral reefs cover less than one percent of the ocean floor. Yet around a quarter of all marine species depend on them."
+      },
+      {
+        "id": "coral_reef_intro_4",
+        "text": "Inside every coral polyp live microscopic algae that turn sunlight into food. Grazing fish and turtles crop the algae, and groupers and reef sharks hunt the grazers."
+      },
+      {
+        "id": "coral_reef_intro_5",
+        "text": "Each link holds the others in balance. Without grazers, algae smother the coral. Without predators, the grazers strip the reef bare."
+      }
+    ],
+    "environment": {
+      "id": "coral_reef_env",
+      "text": "Sunlight ripples across the reef. Every coral head is a neighbourhood, and every fish you see has a role in keeping this living city healthy."
+    },
+    "lab": {
+      "id": "coral_reef_lab",
+      "text": "Watch the producer health closely as you warm the water. Above about twenty nine and a half degrees, the coral begins to bleach, and the whole reef starts to unravel."
+    },
+    "species": {
+      "tang": {
+        "id": "coral_reef_sp_tang",
+        "text": "The blue tang grazes algae from the reef. When threatened, it wedges itself into a crevice and raises a sharp spine near its tail."
+      },
+      "parrotfish": {
+        "id": "coral_reef_sp_parrotfish",
+        "text": "Parrotfish scrape algae from coral with beak-like teeth. In the process, they grind rock into fine sand, building the beaches of tropical islands."
+      },
+      "turtle": {
+        "id": "coral_reef_sp_turtle",
+        "text": "The green sea turtle can live for decades, returning to the same beaches to nest. Its grazing keeps seagrass and algae healthy."
+      },
+      "clownfish": {
+        "id": "coral_reef_sp_clownfish",
+        "text": "The clownfish shelters among the stinging tentacles of an anemone, protected by a special layer of mucus on its skin."
+      },
+      "grouper": {
+        "id": "coral_reef_sp_grouper",
+        "text": "The coral grouper is an ambush hunter. It waits in the shadows of the reef, then strikes in a sudden burst."
+      },
+      "shark": {
+        "id": "coral_reef_sp_shark",
+        "text": "The blacktip reef shark patrols the shallows. As a top predator, it helps keep the populations below it healthy and in balance."
+      }
+    }
+  },
+  "species": [
+    {
+      "id": "tang",
+      "name": "Blue Tang",
+      "scientific_name": "Paracanthurus hepatus",
+      "role": "herbivore",
+      "zone": "water",
+      "speed": 16,
+      "sight": 11,
+      "max_energy": 60,
+      "metabolism": 4.5,
+      "bite": 14,
+      "prey_energy": 45,
+      "maturity_age": 9,
+      "max_age": 90,
+      "reproduce_energy": 42,
+      "reproduce_cooldown": 9,
+      "litter_size": 2,
+      "temp_optimum": 27,
+      "temp_tolerance": 3.5,
+      "water_need": 0.0,
+      "initial_count": 22,
+      "max_population": 70,
+      "body": "fish",
+      "color": [
+        0.12,
+        0.35,
+        0.85
+      ],
+      "accent": [
+        0.98,
+        0.85,
+        0.15
+      ],
+      "scale": 0.45,
+      "info": {
+        "status": "Least Concern",
+        "diet": "Algae and plankton",
+        "size": "25\u201330 cm",
+        "fact": "Carries a scalpel-like spine at the base of its tail."
+      }
+    },
+    {
+      "id": "parrotfish",
+      "name": "Steephead Parrotfish",
+      "scientific_name": "Chlorurus microrhinos",
+      "role": "herbivore",
+      "zone": "water",
+      "speed": 14,
+      "sight": 11,
+      "max_energy": 90,
+      "metabolism": 6,
+      "bite": 22,
+      "prey_energy": 70,
+      "maturity_age": 12,
+      "max_age": 120,
+      "reproduce_energy": 62,
+      "reproduce_cooldown": 11,
+      "litter_size": 2,
+      "temp_optimum": 27,
+      "temp_tolerance": 3.5,
+      "water_need": 0.0,
+      "initial_count": 16,
+      "max_population": 50,
+      "body": "fish",
+      "color": [
+        0.15,
+        0.7,
+        0.62
+      ],
+      "accent": [
+        0.9,
+        0.45,
+        0.55
+      ],
+      "scale": 0.7,
+      "info": {
+        "status": "Least Concern",
+        "diet": "Algae scraped from coral",
+        "size": "Up to 70 cm",
+        "fact": "Sleeps inside a mucus 'sleeping bag' it secretes each night."
+      }
+    },
+    {
+      "id": "turtle",
+      "name": "Green Sea Turtle",
+      "scientific_name": "Chelonia mydas",
+      "role": "herbivore",
+      "zone": "water",
+      "speed": 11,
+      "sight": 13,
+      "max_energy": 150,
+      "metabolism": 6,
+      "bite": 24,
+      "prey_energy": 120,
+      "maturity_age": 20,
+      "max_age": 220,
+      "reproduce_energy": 110,
+      "reproduce_cooldown": 22,
+      "litter_size": 2,
+      "defense": 0.75,
+      "temp_optimum": 26,
+      "temp_tolerance": 5,
+      "water_need": 0.0,
+      "initial_count": 7,
+      "max_population": 18,
+      "body": "turtle",
+      "color": [
+        0.42,
+        0.4,
+        0.25
+      ],
+      "accent": [
+        0.62,
+        0.58,
+        0.4
+      ],
+      "scale": 1.0,
+      "info": {
+        "status": "Least Concern",
+        "diet": "Seagrass and algae",
+        "size": "0.8\u20131.2 m shell",
+        "fact": "Named for the green colour of its fat, not its shell."
+      }
+    },
+    {
+      "id": "clownfish",
+      "name": "Clownfish",
+      "scientific_name": "Amphiprion percula",
+      "role": "omnivore",
+      "zone": "water",
+      "speed": 10,
+      "sight": 8,
+      "max_energy": 40,
+      "metabolism": 3,
+      "bite": 9,
+      "prey_energy": 25,
+      "maturity_age": 7,
+      "max_age": 70,
+      "reproduce_energy": 28,
+      "reproduce_cooldown": 7,
+      "litter_size": 3,
+      "defense": 0.3,
+      "temp_optimum": 27,
+      "temp_tolerance": 3.5,
+      "water_need": 0.0,
+      "initial_count": 20,
+      "max_population": 70,
+      "body": "fish",
+      "color": [
+        0.98,
+        0.48,
+        0.1
+      ],
+      "accent": [
+        0.98,
+        0.98,
+        0.96
+      ],
+      "scale": 0.3,
+      "info": {
+        "status": "Least Concern",
+        "diet": "Algae, plankton, small invertebrates",
+        "size": "8\u201311 cm",
+        "fact": "All clownfish are born male; the dominant one can become female."
+      }
+    },
+    {
+      "id": "grouper",
+      "name": "Coral Grouper",
+      "scientific_name": "Plectropomus leopardus",
+      "role": "carnivore",
+      "zone": "water",
+      "diet": [
+        "clownfish",
+        "tang"
+      ],
+      "speed": 18,
+      "sight": 15,
+      "max_energy": 110,
+      "metabolism": 3.5,
+      "prey_energy": 85,
+      "maturity_age": 16,
+      "max_age": 140,
+      "reproduce_energy": 75,
+      "reproduce_cooldown": 18,
+      "litter_size": 2,
+      "catch_chance": 0.5,
+      "temp_optimum": 27,
+      "temp_tolerance": 4,
+      "water_need": 0.0,
+      "initial_count": 6,
+      "max_population": 14,
+      "body": "fish",
+      "color": [
+        0.8,
+        0.3,
+        0.25
+      ],
+      "accent": [
+        0.3,
+        0.5,
+        0.8
+      ],
+      "scale": 0.95,
+      "info": {
+        "status": "Least Concern",
+        "diet": "Small reef fish",
+        "size": "Up to 1.2 m",
+        "fact": "Sometimes hunts cooperatively with moray eels."
+      }
+    },
+    {
+      "id": "shark",
+      "name": "Blacktip Reef Shark",
+      "scientific_name": "Carcharhinus melanopterus",
+      "role": "carnivore",
+      "zone": "water",
+      "diet": [
+        "parrotfish",
+        "tang",
+        "grouper"
+      ],
+      "speed": 24,
+      "sight": 22,
+      "max_energy": 170,
+      "metabolism": 4.5,
+      "prey_energy": 120,
+      "maturity_age": 22,
+      "max_age": 180,
+      "reproduce_energy": 115,
+      "reproduce_cooldown": 24,
+      "litter_size": 2,
+      "catch_chance": 0.45,
+      "temp_optimum": 27,
+      "temp_tolerance": 5,
+      "water_need": 0.0,
+      "initial_count": 4,
+      "max_population": 9,
+      "body": "shark",
+      "color": [
+        0.55,
+        0.58,
+        0.6
+      ],
+      "accent": [
+        0.12,
+        0.12,
+        0.14
+      ],
+      "scale": 1.4,
+      "info": {
+        "status": "Vulnerable",
+        "diet": "Reef fish, crustaceans, cephalopods",
+        "size": "1.2\u20131.6 m",
+        "fact": "Its black-tipped first dorsal fin often breaks the surface in shallow water."
+      }
+    }
+  ]
+}

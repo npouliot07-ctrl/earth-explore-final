@@ -1,0 +1,33 @@
+{
+  "id": "amazon_mossy_boulder_a",
+  "name": "Mossy boulder",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE by tools/envgen (procedural, Blender) - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "normal": "normal.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "triangles": 1800,
+      "size_m": [
+        1.819,
+        2.053,
+        1.754
+      ],
+      "glb": "lod0.glb"
+    },
+    {
+      "file": "lod1.bam",
+      "triangles": 630,
+      "size_m": [
+        1.813,
+        2.045,
+        1.771
+      ],
+      "glb": "lod1.glb"
+    }
+  ]
+}

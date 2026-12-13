@@ -1,0 +1,33 @@
+{
+  "id": "arctic_ice_block",
+  "name": "Ice block",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE by tools/envgen (procedural, Blender) - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "normal": "normal.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "triangles": 900,
+      "size_m": [
+        1.289,
+        0.861,
+        1.02
+      ],
+      "glb": "lod0.glb"
+    },
+    {
+      "file": "lod1.bam",
+      "triangles": 314,
+      "size_m": [
+        1.29,
+        0.859,
+        1.027
+      ],
+      "glb": "lod1.glb"
+    }
+  ]
+}

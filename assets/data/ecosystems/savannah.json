@@ -1,0 +1,600 @@
+{
+  "id": "savannah",
+  "order": 2,
+  "name": "African Savannah",
+  "region": "East Africa \u00b7 Serengeti",
+  "location": {
+    "lat": -2.3,
+    "lon": 34.8
+  },
+  "tagline": "Sweeping grasslands where the great herds follow the rain and the largest land predators follow the herds.",
+  "description": "Open grassland scattered with acacia trees, shaped by a wet and a dry season, fire and the appetite of millions of grazing animals.",
+  "world_size": 130,
+  "grid_cells": 24,
+  "water": {
+    "type": "pools",
+    "pools": [
+      [
+        -28,
+        18,
+        7
+      ],
+      [
+        30,
+        -22,
+        6
+      ],
+      [
+        8,
+        40,
+        4.5
+      ]
+    ],
+    "wobble": 1.0
+  },
+  "default_temperature": 24,
+  "temperature_range": [
+    10,
+    42
+  ],
+  "reference": {
+    "biodiversity_score": 8.6,
+    "avg_temperature": "24\u00b0C",
+    "climate": "Tropical wet & dry",
+    "rainfall": "500\u20131,200 mm / year",
+    "area": "Serengeti ecosystem \u2248 30,000 km\u00b2",
+    "key_species_figure": "1.3M+",
+    "key_species_label": "migrating wildebeest",
+    "meters": {
+      "Temperature": [
+        5,
+        "Warm"
+      ],
+      "Vegetation": [
+        5,
+        "Seasonal"
+      ],
+      "Predators": [
+        6,
+        "High"
+      ]
+    },
+    "facts": [
+      "Savannas cover roughly a fifth of Earth's land surface.",
+      "The Serengeti migration moves well over a million wildebeest with hundreds of thousands of zebra and gazelle.",
+      "Grazers and fire stop savannas turning into woodland - large animals literally shape the landscape."
+    ],
+    "sources": [
+      "WWF \u2013 Greater Serengeti grassland ecoregion",
+      "IUCN Red List",
+      "A Primer on Savanna Ecology (IDS)"
+    ]
+  },
+  "visual": {
+    "accent": [
+      0.93,
+      0.74,
+      0.42
+    ],
+    "sky_top": [
+      0.5,
+      0.64,
+      0.82
+    ],
+    "sky_horizon": [
+      0.97,
+      0.89,
+      0.76
+    ],
+    "fog_color": [
+      0.9,
+      0.84,
+      0.74
+    ],
+    "fog_density": 0.0036,
+    "sun_color": [
+      1.0,
+      0.84,
+      0.66
+    ],
+    "sun_hpr": [
+      -125,
+      -13,
+      0
+    ],
+    "sun_strength": 1.5,
+    "ambient": [
+      0.47,
+      0.46,
+      0.47
+    ],
+    "ground": [
+      [
+        0.58,
+        0.5,
+        0.3
+      ],
+      [
+        0.66,
+        0.58,
+        0.34
+      ],
+      [
+        0.5,
+        0.47,
+        0.3
+      ]
+    ],
+    "terrain_height": 2.5,
+    "terrain_scale": 0.022,
+    "water_color": [
+      0.42,
+      0.52,
+      0.55,
+      0.88
+    ],
+    "water_level": -0.5,
+    "vegetation": [
+      {
+        "type": "acacia",
+        "count": 32
+      },
+      {
+        "type": "grass",
+        "count": 1400
+      },
+      {
+        "type": "dry_bush",
+        "count": 90
+      }
+    ],
+    "rocks": 18,
+    "particles": [
+      {
+        "type": "dust",
+        "count": 160
+      }
+    ],
+    "light_rays": false,
+    "camera": {
+      "pitch": 18,
+      "dist": 36
+    },
+    "exposure": 1.05,
+    "horizon_hills": {
+      "style": "mountains",
+      "radius": [
+        340,
+        800
+      ],
+      "height": [
+        6,
+        72
+      ],
+      "color": [
+        0.34,
+        0.31,
+        0.33
+      ],
+      "snow_line": 9,
+      "massifs": 4,
+      "haze": 0.58,
+      "haze_color": [
+        0.8,
+        0.78,
+        0.76
+      ],
+      "rugged": 0.55
+    },
+    "saturation": 0.82,
+    "sky_light": 1.0,
+    "ground_bounce": 0.8,
+    "water_reflections": {
+      "color": [
+        0.25,
+        0.26,
+        0.21,
+        0.97
+      ],
+      "resolution": 0.5
+    },
+    "wind": {
+      "strength": 0.16,
+      "speed": 1.7,
+      "turbulence": 0.35,
+      "dir_deg": 20
+    },
+    "relief": 4.5,
+    "relief_scale": 0.006,
+    "relief_ridges": 0.25,
+    "relief_shore": 22.0,
+    "cinematic": {
+      "tone_mapping": "agx",
+      "punch": 0.6,
+      "exposure": 1.1,
+      "environment_strength": 1.0,
+      "environment": {
+        "sky": 1.0,
+        "glow": 1.3,
+        "ground_sun": 0.9
+      },
+      "fog": {
+        "sun_glow": 0.8,
+        "sun_color": [
+          1.0,
+          0.82,
+          0.58
+        ],
+        "height_falloff": 7.0,
+        "base_height": 0.0
+      },
+      "post": {
+        "ao": 0.5,
+        "ao_radius": 0.8,
+        "bloom": 0.4,
+        "bloom_threshold": 0.8,
+        "shafts": 0.0,
+        "contrast": 0.36,
+        "saturation": 1.06,
+        "split_tone": 0.16,
+        "vignette": 0.28
+      }
+    }
+  },
+  "audio": {
+    "ambient": "savannah",
+    "music": "plains"
+  },
+  "producer": {
+    "name": "Grasses",
+    "growth_rate": 0.34,
+    "capacity": 40,
+    "temp_optimum": 25,
+    "temp_tolerance": 8
+  },
+  "chapters": [
+    {
+      "title": "Location",
+      "body": "The Serengeti stretches from northern Tanzania into south-western Kenya, a high plain between the Great Rift Valley and Lake Victoria.",
+      "narration": "savannah_intro_1"
+    },
+    {
+      "title": "Climate",
+      "body": "Warm year-round, with a long rainy season and a hard dry season. Rainfall decides where the grass grows, and the herds follow it.",
+      "narration": "savannah_intro_2"
+    },
+    {
+      "title": "Biodiversity",
+      "body": "Few places on Earth hold such numbers of large mammals: wildebeest, zebra, gazelle, giraffe and elephant share the same plains.",
+      "narration": "savannah_intro_3"
+    },
+    {
+      "title": "Food web",
+      "body": "Grasses feed the grazers; acacia leaves feed giraffes. Lions and cheetahs hunt the herds - each with a very different strategy.",
+      "narration": "savannah_intro_4"
+    },
+    {
+      "title": "Relationships",
+      "body": "Elephants knock down trees and keep the plains open; grazers trim the grass so new shoots can grow.",
+      "narration": "savannah_intro_5"
+    }
+  ],
+  "narration": {
+    "intro": [
+      {
+        "id": "savannah_intro_1",
+        "text": "Between the Rift Valley and the shores of Lake Victoria lies a vast, open plain. The Maasai called it the place where the land runs on forever."
+      },
+      {
+        "id": "savannah_intro_2",
+        "text": "Life here is ruled by the rain. When it falls, the grass returns almost overnight, and the herds turn to follow it across hundreds of kilometres."
+      },
+      {
+        "id": "savannah_intro_3",
+        "text": "No other place on Earth holds such a density of large animals. Zebra, gazelle, giraffe and elephant all share these same grasslands."
+      },
+      {
+        "id": "savannah_intro_4",
+        "text": "The grass feeds the grazers, and the grazers feed the hunters. A lion pride relies on teamwork and ambush. A cheetah relies on a single, explosive sprint."
+      },
+      {
+        "id": "savannah_intro_5",
+        "text": "Even the landscape is shaped by its animals. Elephants push over trees, grazers trim the grass, and together they keep the plains open."
+      }
+    ],
+    "environment": {
+      "id": "savannah_env",
+      "text": "The afternoon heat settles over the plain. Watch the herds closely. Every few moments, one of them lifts its head to check the long grass for danger."
+    },
+    "lab": {
+      "id": "savannah_lab",
+      "text": "Try reducing the rainfall. On a real savannah, a failed wet season ripples through every level of the food web."
+    },
+    "species": {
+      "zebra": {
+        "id": "savannah_sp_zebra",
+        "text": "No two zebras share the same stripes. Moving together, a herd becomes a confusing blur that makes it harder for a predator to single out one animal."
+      },
+      "gazelle": {
+        "id": "savannah_sp_gazelle",
+        "text": "Thomson's gazelles are small, fast and alert. Their speed and sudden changes of direction are their best defence against the cheetah."
+      },
+      "giraffe": {
+        "id": "savannah_sp_giraffe",
+        "text": "The giraffe browses where no other grazer can reach, stripping acacia leaves with a tongue up to half a metre long."
+      },
+      "elephant": {
+        "id": "savannah_sp_elephant",
+        "text": "The African savanna elephant is the largest land animal alive. It can eat more than a hundred kilograms of vegetation in a single day."
+      },
+      "lion": {
+        "id": "savannah_sp_lion",
+        "text": "Lions are the only truly social cats. A pride's females hunt together, often at dusk, coordinating their approach across the open grass."
+      },
+      "cheetah": {
+        "id": "savannah_sp_cheetah",
+        "text": "The cheetah is built for speed, reaching close to a hundred kilometres an hour. But each sprint is so exhausting that it can only last a few hundred metres."
+      }
+    }
+  },
+  "species": [
+    {
+      "id": "zebra",
+      "name": "Plains Zebra",
+      "scientific_name": "Equus quagga",
+      "role": "herbivore",
+      "zone": "land",
+      "speed": 18,
+      "sight": 13,
+      "max_energy": 110,
+      "metabolism": 7,
+      "bite": 24,
+      "prey_energy": 90,
+      "maturity_age": 12,
+      "max_age": 120,
+      "reproduce_energy": 75,
+      "reproduce_cooldown": 11,
+      "litter_size": 1,
+      "defense": 0.25,
+      "temp_optimum": 25,
+      "temp_tolerance": 8,
+      "water_need": 0.7,
+      "initial_count": 20,
+      "max_population": 60,
+      "body": "horse",
+      "color": [
+        0.92,
+        0.91,
+        0.88
+      ],
+      "accent": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "scale": 1.1,
+      "info": {
+        "status": "Near Threatened",
+        "diet": "Grasses",
+        "size": "2.2\u20132.5 m long",
+        "fact": "Stripe patterns may deter biting flies as well as predators."
+      }
+    },
+    {
+      "id": "gazelle",
+      "name": "Thomson's Gazelle",
+      "scientific_name": "Eudorcas thomsonii",
+      "role": "herbivore",
+      "zone": "land",
+      "speed": 24,
+      "sight": 14,
+      "max_energy": 70,
+      "metabolism": 5,
+      "bite": 16,
+      "prey_energy": 55,
+      "maturity_age": 9,
+      "max_age": 90,
+      "reproduce_energy": 50,
+      "reproduce_cooldown": 9,
+      "litter_size": 1,
+      "temp_optimum": 25,
+      "temp_tolerance": 8,
+      "water_need": 0.3,
+      "initial_count": 24,
+      "max_population": 70,
+      "body": "antelope",
+      "color": [
+        0.78,
+        0.55,
+        0.32
+      ],
+      "accent": [
+        0.15,
+        0.1,
+        0.07
+      ],
+      "scale": 0.65,
+      "info": {
+        "status": "Least Concern",
+        "diet": "Short grasses and herbs",
+        "size": "0.8\u20131.1 m long",
+        "fact": "Performs a stiff-legged bouncing leap called 'stotting' to signal fitness."
+      }
+    },
+    {
+      "id": "giraffe",
+      "name": "Giraffe",
+      "scientific_name": "Giraffa camelopardalis",
+      "role": "herbivore",
+      "zone": "land",
+      "speed": 15,
+      "sight": 20,
+      "max_energy": 150,
+      "metabolism": 8,
+      "bite": 28,
+      "prey_energy": 140,
+      "maturity_age": 16,
+      "max_age": 160,
+      "reproduce_energy": 105,
+      "reproduce_cooldown": 16,
+      "litter_size": 1,
+      "defense": 0.7,
+      "temp_optimum": 26,
+      "temp_tolerance": 8,
+      "water_need": 0.25,
+      "initial_count": 9,
+      "max_population": 25,
+      "body": "giraffe",
+      "color": [
+        0.86,
+        0.66,
+        0.36
+      ],
+      "accent": [
+        0.45,
+        0.25,
+        0.1
+      ],
+      "scale": 1.0,
+      "info": {
+        "status": "Vulnerable",
+        "diet": "Acacia leaves and shoots",
+        "size": "Up to 5.5 m tall",
+        "fact": "Has the same number of neck vertebrae as a human - seven."
+      }
+    },
+    {
+      "id": "elephant",
+      "name": "African Elephant",
+      "scientific_name": "Loxodonta africana",
+      "role": "herbivore",
+      "zone": "land",
+      "speed": 13,
+      "sight": 16,
+      "max_energy": 220,
+      "metabolism": 11,
+      "bite": 40,
+      "prey_energy": 200,
+      "maturity_age": 22,
+      "max_age": 220,
+      "reproduce_energy": 160,
+      "reproduce_cooldown": 22,
+      "litter_size": 1,
+      "defense": 0.92,
+      "temp_optimum": 26,
+      "temp_tolerance": 8,
+      "water_need": 0.9,
+      "initial_count": 7,
+      "max_population": 16,
+      "body": "elephant",
+      "color": [
+        0.48,
+        0.45,
+        0.43
+      ],
+      "accent": [
+        0.38,
+        0.35,
+        0.33
+      ],
+      "scale": 1.0,
+      "info": {
+        "status": "Endangered",
+        "diet": "Grass, bark, leaves, fruit",
+        "size": "Up to 4 m at the shoulder",
+        "fact": "Can detect rumbling calls through the ground with its feet."
+      }
+    },
+    {
+      "id": "lion",
+      "name": "Lion",
+      "scientific_name": "Panthera leo",
+      "role": "carnivore",
+      "zone": "land",
+      "diet": [
+        "zebra",
+        "gazelle",
+        "giraffe",
+        "elephant"
+      ],
+      "speed": 22,
+      "sight": 20,
+      "max_energy": 170,
+      "metabolism": 4.5,
+      "prey_energy": 120,
+      "maturity_age": 18,
+      "max_age": 150,
+      "reproduce_energy": 110,
+      "reproduce_cooldown": 20,
+      "litter_size": 2,
+      "catch_chance": 0.45,
+      "temp_optimum": 25,
+      "temp_tolerance": 9,
+      "water_need": 0.5,
+      "initial_count": 6,
+      "max_population": 14,
+      "body": "cat",
+      "color": [
+        0.8,
+        0.64,
+        0.38
+      ],
+      "accent": [
+        0.45,
+        0.3,
+        0.15
+      ],
+      "scale": 1.15,
+      "info": {
+        "status": "Vulnerable",
+        "diet": "Zebra, wildebeest, buffalo, gazelle",
+        "size": "1.4\u20132.5 m + tail",
+        "fact": "A lion's roar can be heard up to 8 km away."
+      }
+    },
+    {
+      "id": "cheetah",
+      "name": "Cheetah",
+      "scientific_name": "Acinonyx jubatus",
+      "role": "carnivore",
+      "zone": "land",
+      "diet": [
+        "gazelle"
+      ],
+      "speed": 34,
+      "sight": 22,
+      "max_energy": 110,
+      "metabolism": 3.5,
+      "prey_energy": 80,
+      "maturity_age": 16,
+      "max_age": 120,
+      "reproduce_energy": 75,
+      "reproduce_cooldown": 18,
+      "litter_size": 2,
+      "catch_chance": 0.5,
+      "temp_optimum": 26,
+      "temp_tolerance": 8,
+      "water_need": 0.2,
+      "initial_count": 4,
+      "max_population": 9,
+      "body": "cat",
+      "color": [
+        0.86,
+        0.72,
+        0.45
+      ],
+      "accent": [
+        0.12,
+        0.1,
+        0.08
+      ],
+      "scale": 0.9,
+      "info": {
+        "status": "Vulnerable",
+        "diet": "Gazelle, impala, hares",
+        "size": "1.1\u20131.5 m + tail",
+        "fact": "The fastest land animal; accelerates faster than most sports cars."
+      }
+    }
+  ]
+}

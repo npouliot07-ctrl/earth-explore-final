@@ -1,0 +1,118 @@
+{
+  "id": "free_grass_clump",
+  "name": "Dry grass tussock",
+  "type": "3dplant",
+  "foliage": true,
+  "source": "Generated for ECO EXPLORE with Higgsfield (gpt-image-2 grass photographs); built by tools/free_pack/build_free_pack.py - original, licence-free",
+  "maps": {
+    "base": "base.png",
+    "orm": "orm.jpg"
+  },
+  "variants": [
+    {
+      "variant": "A",
+      "lods": [
+        {
+          "file": "varA_lod0.bam",
+          "glb": "varA_lod0.glb",
+          "triangles": 8,
+          "size_m": [
+            0.717,
+            0.63,
+            0.846
+          ]
+        },
+        {
+          "file": "varA_lod1.bam",
+          "glb": "varA_lod1.glb",
+          "triangles": 6,
+          "size_m": [
+            0.611,
+            0.624,
+            0.768
+          ]
+        },
+        {
+          "file": "varA_lod2.bam",
+          "glb": "varA_lod2.glb",
+          "triangles": 4,
+          "size_m": [
+            0.762,
+            0.624,
+            0.768
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "B",
+      "lods": [
+        {
+          "file": "varB_lod0.bam",
+          "glb": "varB_lod0.glb",
+          "triangles": 8,
+          "size_m": [
+            0.806,
+            0.699,
+            0.813
+          ]
+        },
+        {
+          "file": "varB_lod1.bam",
+          "glb": "varB_lod1.glb",
+          "triangles": 6,
+          "size_m": [
+            0.659,
+            0.699,
+            0.813
+          ]
+        },
+        {
+          "file": "varB_lod2.bam",
+          "glb": "varB_lod2.glb",
+          "triangles": 4,
+          "size_m": [
+            0.79,
+            0.699,
+            0.791
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "C",
+      "lods": [
+        {
+          "file": "varC_lod0.bam",
+          "glb": "varC_lod0.glb",
+          "triangles": 8,
+          "size_m": [
+            0.714,
+            0.622,
+            0.714
+          ]
+        },
+        {
+          "file": "varC_lod1.bam",
+          "glb": "varC_lod1.glb",
+          "triangles": 6,
+          "size_m": [
+            0.665,
+            0.622,
+            0.714
+          ]
+        },
+        {
+          "file": "varC_lod2.bam",
+          "glb": "varC_lod2.glb",
+          "triangles": 4,
+          "size_m": [
+            0.661,
+            0.622,
+            0.654
+          ]
+        }
+      ]
+    }
+  ]
+}

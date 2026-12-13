@@ -1,0 +1,98 @@
+{
+  "_note": "3D animal quality benchmark - kept separate from the 24-species library. Download the models with: python tools/fetch_higgsfield_assets.py",
+  "environment": "arctic",
+  "models": [
+    {
+      "id": "red_fox",
+      "name": "Red Fox",
+      "scientific_name": "Vulpes vulpes",
+      "file": "red_fox.glb",
+      "height_m": 0.55,
+      "heading_offset": -90,
+      "tool": "Higgsfield \u00b7 Hunyuan3D v3 image-to-3D (from a GPT Image 2.6 reference)",
+      "compare": {
+        "body": "fox",
+        "color": [
+          0.82,
+          0.4,
+          0.15
+        ],
+        "accent": [
+          0.12,
+          0.09,
+          0.08
+        ]
+      },
+      "notes": {
+        "summary": "Second attempt (neutral side-profile, flat-light reference). Head straight; clean legs, black stockings and white tail tip. Slight smear around the mouth."
+      },
+      "lods": [
+        "red_fox_lod1.glb",
+        "red_fox_lod2.glb"
+      ],
+      "animated": "red_fox_rigged.glb",
+      "anim_speeds": {
+        "walk": 0.442,
+        "trot": 1.871
+      }
+    },
+    {
+      "id": "white_tailed_deer",
+      "name": "White-tailed Deer",
+      "scientific_name": "Odocoileus virginianus",
+      "file": "white_tailed_deer.glb",
+      "height_m": 1.6,
+      "heading_offset": -90,
+      "tool": "Higgsfield \u00b7 Hunyuan3D v3 image-to-3D (from a GPT Image 2.6 reference)",
+      "compare": {
+        "body": "deer",
+        "color": [
+          0.62,
+          0.38,
+          0.22
+        ],
+        "accent": [
+          0.92,
+          0.9,
+          0.86
+        ]
+      },
+      "notes": {
+        "summary": "First attempt. Strong antlers, legs and hooves; head baked turned towards the camera (from the reference pose); smooth, slightly painted fur texture."
+      },
+      "lods": [
+        "white_tailed_deer_lod1.glb",
+        "white_tailed_deer_lod2.glb"
+      ]
+    },
+    {
+      "id": "brown_bear",
+      "name": "Brown Bear",
+      "scientific_name": "Ursus arctos",
+      "file": "brown_bear.glb",
+      "height_m": 1.25,
+      "heading_offset": 180,
+      "tool": "Higgsfield \u00b7 Hunyuan3D v3 image-to-3D (from a GPT Image 2.6 reference)",
+      "compare": {
+        "body": "quadruped",
+        "color": [
+          0.36,
+          0.25,
+          0.16
+        ],
+        "accent": [
+          0.22,
+          0.15,
+          0.1
+        ]
+      },
+      "notes": {
+        "summary": "First attempt. Convincing mass, paws and claws; head slightly turned; pale shoulder band and light muzzle baked from reference lighting."
+      },
+      "lods": [
+        "brown_bear_lod1.glb",
+        "brown_bear_lod2.glb"
+      ]
+    }
+  ]
+}

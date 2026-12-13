@@ -1,0 +1,33 @@
+{
+  "id": "reef_bommie_a",
+  "name": "Reef bommie",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE by tools/envgen (procedural, Blender) - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "normal": "normal.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "triangles": 5000,
+      "size_m": [
+        3.278,
+        3.925,
+        2.011
+      ],
+      "glb": "lod0.glb"
+    },
+    {
+      "file": "lod1.bam",
+      "triangles": 1750,
+      "size_m": [
+        3.281,
+        3.933,
+        2.011
+      ],
+      "glb": "lod1.glb"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "arctic_scree",
+  "name": "Frost-shattered scree",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE by tools/envgen (procedural, Blender) - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "normal": "normal.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "triangles": 2600,
+      "size_m": [
+        2.708,
+        2.537,
+        0.223
+      ],
+      "glb": "lod0.glb"
+    },
+    {
+      "file": "lod1.bam",
+      "triangles": 908,
+      "size_m": [
+        2.709,
+        2.535,
+        0.221
+      ],
+      "glb": "lod1.glb"
+    }
+  ]
+}

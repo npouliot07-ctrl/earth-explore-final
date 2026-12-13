@@ -1,0 +1,33 @@
+{
+  "id": "savannah_kopje_b",
+  "name": "Low kopje",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE by tools/envgen (procedural, Blender) - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "normal": "normal.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "triangles": 5500,
+      "size_m": [
+        9.896,
+        9.637,
+        3.619
+      ],
+      "glb": "lod0.glb"
+    },
+    {
+      "file": "lod1.bam",
+      "triangles": 1922,
+      "size_m": [
+        9.896,
+        9.639,
+        3.621
+      ],
+      "glb": "lod1.glb"
+    }
+  ]
+}

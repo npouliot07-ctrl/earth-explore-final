@@ -1,0 +1,33 @@
+{
+  "id": "reef_leather_coral",
+  "name": "Leather coral (Sarcophyton)",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE by tools/envgen (procedural, Blender) - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "normal": "normal.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "triangles": 1800,
+      "size_m": [
+        0.809,
+        0.803,
+        0.382
+      ],
+      "glb": "lod0.glb"
+    },
+    {
+      "file": "lod1.bam",
+      "triangles": 630,
+      "size_m": [
+        0.808,
+        0.804,
+        0.381
+      ],
+      "glb": "lod1.glb"
+    }
+  ]
+}

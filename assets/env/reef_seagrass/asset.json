@@ -1,0 +1,33 @@
+{
+  "id": "reef_seagrass",
+  "name": "Turtle-grass clump",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE by tools/envgen (procedural, Blender) - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "triangles": 900,
+      "size_m": [
+        0.504,
+        0.473,
+        0.503
+      ],
+      "glb": "lod0.glb"
+    },
+    {
+      "file": "lod1.bam",
+      "triangles": 450,
+      "size_m": [
+        0.503,
+        0.474,
+        0.503
+      ],
+      "glb": "lod1.glb"
+    }
+  ],
+  "foliage": true
+}

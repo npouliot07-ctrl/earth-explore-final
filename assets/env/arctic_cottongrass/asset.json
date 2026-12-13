@@ -1,0 +1,33 @@
+{
+  "id": "arctic_cottongrass",
+  "name": "Cotton-grass tussock",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE by tools/envgen (procedural, Blender) - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "triangles": 1512,
+      "size_m": [
+        1.008,
+        0.965,
+        0.677
+      ],
+      "glb": "lod0.glb"
+    },
+    {
+      "file": "lod1.bam",
+      "triangles": 604,
+      "size_m": [
+        0.946,
+        0.828,
+        0.674
+      ],
+      "glb": "lod1.glb"
+    }
+  ],
+  "foliage": true
+}

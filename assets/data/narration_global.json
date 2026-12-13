@@ -1,0 +1,4 @@
+{
+  "globe_welcome": {"id": "globe_welcome", "text": "This is our planet, seen whole. Every region you see marked here is a living system, shaped by climate, by water, and by the animals and plants that depend on one another. Choose a place, and let's go and explore it."},
+  "lab_intro": {"id": "lab_intro", "text": "This is the simulation laboratory. Everything you see here is produced by the model, not measured in the field. Change one condition at a time, and compare what happens."}
+}

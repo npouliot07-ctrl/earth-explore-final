@@ -1,0 +1,33 @@
+{
+  "id": "amazon_buttress_tree_a",
+  "name": "Buttress-rooted rainforest giant",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE by tools/envgen (procedural, Blender) - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "normal": "normal.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "triangles": 6000,
+      "size_m": [
+        18.614,
+        15.924,
+        21.632
+      ],
+      "glb": "lod0.glb"
+    },
+    {
+      "file": "lod1.bam",
+      "triangles": 2100,
+      "size_m": [
+        18.568,
+        15.904,
+        21.629
+      ],
+      "glb": "lod1.glb"
+    }
+  ]
+}

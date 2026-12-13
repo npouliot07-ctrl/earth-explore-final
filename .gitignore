@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+user_settings.json
+*.part
+/frames/
+assets/scans/
+logs/
+.venv/
+venv/
+dist/
+_to_delete/
+.DS_Store

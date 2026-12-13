@@ -1,0 +1,34 @@
+{
+  "id": "arctic_mat_crowberry",
+  "name": "Crowberry mat",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE by tools/envgen (procedural, Blender) - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "normal": "normal.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "triangles": 1680,
+      "size_m": [
+        1.43,
+        1.334,
+        0.211
+      ],
+      "glb": "lod0.glb"
+    },
+    {
+      "file": "lod1.bam",
+      "triangles": 588,
+      "size_m": [
+        1.446,
+        1.337,
+        0.212
+      ],
+      "glb": "lod1.glb"
+    }
+  ],
+  "foliage": true
+}

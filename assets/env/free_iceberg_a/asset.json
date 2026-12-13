@@ -1,0 +1,32 @@
+{
+  "id": "free_iceberg_a",
+  "name": "Iceberg",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE with Higgsfield (Hunyuan3D v3 image-to-3D); built by tools/free_pack/build_free_pack.py - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "glb": "lod0.glb",
+      "triangles": 9000,
+      "size_m": [
+        6.976,
+        10.998,
+        7.256
+      ]
+    },
+    {
+      "file": "lod1.bam",
+      "glb": "lod1.glb",
+      "triangles": 2400,
+      "size_m": [
+        6.969,
+        10.993,
+        7.255
+      ]
+    }
+  ]
+}

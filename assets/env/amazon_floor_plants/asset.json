@@ -1,0 +1,15 @@
+{
+  "id": "amazon_floor_plants",
+  "name": "Rainforest floor seedlings and herbs",
+  "type": "atlas",
+  "source": "Generated for ECO EXPLORE by tools/envgen/cards.py (procedural) - original, licence-free",
+  "maps": {
+    "base": "base.png",
+    "orm": "orm.jpg"
+  },
+  "grid": [
+    4,
+    2
+  ],
+  "lods": []
+}

@@ -1,0 +1,33 @@
+{
+  "id": "reef_boulder_coral_b",
+  "name": "Purple boulder coral",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE by tools/envgen (procedural, Blender) - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "normal": "normal.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "triangles": 2200,
+      "size_m": [
+        1.525,
+        1.426,
+        0.82
+      ],
+      "glb": "lod0.glb"
+    },
+    {
+      "file": "lod1.bam",
+      "triangles": 770,
+      "size_m": [
+        1.515,
+        1.426,
+        0.824
+      ],
+      "glb": "lod1.glb"
+    }
+  ]
+}

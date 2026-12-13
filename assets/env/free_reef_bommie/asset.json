@@ -1,0 +1,32 @@
+{
+  "id": "free_reef_bommie",
+  "name": "Coral bommie",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE with Higgsfield (Hunyuan3D v3 image-to-3D); built by tools/free_pack/build_free_pack.py - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "glb": "lod0.glb",
+      "triangles": 10000,
+      "size_m": [
+        4.971,
+        4.993,
+        3.67
+      ]
+    },
+    {
+      "file": "lod1.bam",
+      "glb": "lod1.glb",
+      "triangles": 4144,
+      "size_m": [
+        4.971,
+        4.95,
+        3.67
+      ]
+    }
+  ]
+}

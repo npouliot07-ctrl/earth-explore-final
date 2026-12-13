@@ -1,0 +1,33 @@
+{
+  "id": "amazon_buttress_tree_b",
+  "name": "Buttress-rooted fig",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE by tools/envgen (procedural, Blender) - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "normal": "normal.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "triangles": 5500,
+      "size_m": [
+        13.916,
+        14.119,
+        17.522
+      ],
+      "glb": "lod0.glb"
+    },
+    {
+      "file": "lod1.bam",
+      "triangles": 1922,
+      "size_m": [
+        13.895,
+        14.112,
+        17.515
+      ],
+      "glb": "lod1.glb"
+    }
+  ]
+}

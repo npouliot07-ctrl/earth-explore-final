@@ -1,0 +1,15 @@
+{
+  "id": "free_grass_cards",
+  "name": "Dry savannah grass",
+  "type": "atlas",
+  "source": "Generated for ECO EXPLORE with Higgsfield (gpt-image-2 grass photographs); built by tools/free_pack/build_free_pack.py - original, licence-free",
+  "maps": {
+    "base": "base.png",
+    "orm": "orm.jpg"
+  },
+  "grid": [
+    4,
+    1
+  ],
+  "lods": []
+}

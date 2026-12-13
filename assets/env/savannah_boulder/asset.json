@@ -1,0 +1,33 @@
+{
+  "id": "savannah_boulder",
+  "name": "Weathered granite boulder",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE by tools/envgen (procedural, Blender) - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "normal": "normal.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "triangles": 1600,
+      "size_m": [
+        1.439,
+        1.727,
+        1.338
+      ],
+      "glb": "lod0.glb"
+    },
+    {
+      "file": "lod1.bam",
+      "triangles": 560,
+      "size_m": [
+        1.444,
+        1.725,
+        1.339
+      ],
+      "glb": "lod1.glb"
+    }
+  ]
+}

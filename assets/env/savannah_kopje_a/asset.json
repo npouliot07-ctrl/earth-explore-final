@@ -1,0 +1,33 @@
+{
+  "id": "savannah_kopje_a",
+  "name": "Granite kopje",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE by tools/envgen (procedural, Blender) - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "normal": "normal.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "triangles": 5499,
+      "size_m": [
+        6.802,
+        7.321,
+        4.632
+      ],
+      "glb": "lod0.glb"
+    },
+    {
+      "file": "lod1.bam",
+      "triangles": 1923,
+      "size_m": [
+        6.802,
+        7.319,
+        4.627
+      ],
+      "glb": "lod1.glb"
+    }
+  ]
+}

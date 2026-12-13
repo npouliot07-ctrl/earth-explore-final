@@ -1,0 +1,32 @@
+{
+  "id": "free_iceberg_tabular",
+  "name": "Tabular iceberg",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE with Higgsfield (Hunyuan3D v3 image-to-3D); built by tools/free_pack/build_free_pack.py - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "glb": "lod0.glb",
+      "triangles": 9000,
+      "size_m": [
+        24.0,
+        18.557,
+        6.341
+      ]
+    },
+    {
+      "file": "lod1.bam",
+      "glb": "lod1.glb",
+      "triangles": 5196,
+      "size_m": [
+        23.946,
+        18.427,
+        6.191
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "free_philodendron",
+  "name": "Philodendron",
+  "type": "3dplant",
+  "foliage": true,
+  "source": "Generated for ECO EXPLORE with Higgsfield (gpt-image-2 leaf photograph); built by tools/free_pack/build_free_pack.py - original, licence-free",
+  "maps": {
+    "base": "base.png",
+    "orm": "orm.jpg"
+  },
+  "variants": [
+    {
+      "variant": "A",
+      "lods": [
+        {
+          "file": "varA_lod0.bam",
+          "glb": "varA_lod0.glb",
+          "triangles": 44,
+          "size_m": [
+            1.143,
+            1.196,
+            0.379
+          ]
+        },
+        {
+          "file": "varA_lod1.bam",
+          "glb": "varA_lod1.glb",
+          "triangles": 10,
+          "size_m": [
+            1.206,
+            1.224,
+            0.396
+          ]
+        },
+        {
+          "file": "varA_lod2.bam",
+          "glb": "varA_lod2.glb",
+          "triangles": 6,
+          "size_m": [
+            1.114,
+            1.104,
+            0.398
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "B",
+      "lods": [
+        {
+          "file": "varB_lod0.bam",
+          "glb": "varB_lod0.glb",
+          "triangles": 44,
+          "size_m": [
+            1.087,
+            1.253,
+            0.453
+          ]
+        },
+        {
+          "file": "varB_lod1.bam",
+          "glb": "varB_lod1.glb",
+          "triangles": 10,
+          "size_m": [
+            1.27,
+            1.154,
+            0.49
+          ]
+        },
+        {
+          "file": "varB_lod2.bam",
+          "glb": "varB_lod2.glb",
+          "triangles": 6,
+          "size_m": [
+            1.181,
+            1.354,
+            0.493
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "C",
+      "lods": [
+        {
+          "file": "varC_lod0.bam",
+          "glb": "varC_lod0.glb",
+          "triangles": 44,
+          "size_m": [
+            1.302,
+            1.232,
+            0.386
+          ]
+        },
+        {
+          "file": "varC_lod1.bam",
+          "glb": "varC_lod1.glb",
+          "triangles": 10,
+          "size_m": [
+            1.148,
+            1.294,
+            0.417
+          ]
+        },
+        {
+          "file": "varC_lod2.bam",
+          "glb": "varC_lod2.glb",
+          "triangles": 6,
+          "size_m": [
+            1.107,
+            1.084,
+            0.42
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "reef_boulder_coral_a",
+  "name": "Boulder coral (Porites)",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE by tools/envgen (procedural, Blender) - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "normal": "normal.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "triangles": 2400,
+      "size_m": [
+        1.914,
+        1.774,
+        1.111
+      ],
+      "glb": "lod0.glb"
+    },
+    {
+      "file": "lod1.bam",
+      "triangles": 840,
+      "size_m": [
+        1.911,
+        1.764,
+        1.112
+      ],
+      "glb": "lod1.glb"
+    }
+  ]
+}

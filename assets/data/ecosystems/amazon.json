@@ -1,0 +1,621 @@
+{
+  "id": "amazon",
+  "order": 1,
+  "name": "Amazon Rainforest",
+  "region": "South America",
+  "location": {
+    "lat": -3.4,
+    "lon": -62.2
+  },
+  "tagline": "The world's largest tropical rainforest, a vital carbon sink and home to extraordinary biodiversity.",
+  "description": "A layered forest of towering emergent trees, a closed canopy and a dim, humid understorey, threaded by thousands of rivers.",
+  "world_size": 120,
+  "grid_cells": 24,
+  "water": {
+    "type": "river",
+    "width": 9,
+    "amplitude": 12,
+    "frequency": 0.045,
+    "offset": 6
+  },
+  "default_temperature": 27,
+  "temperature_range": [
+    15,
+    42
+  ],
+  "reference": {
+    "biodiversity_score": 9.8,
+    "avg_temperature": "27\u00b0C",
+    "climate": "Equatorial, high humidity",
+    "rainfall": "2,000\u20133,000 mm / year",
+    "area": "\u22486.7 million km\u00b2 Amazon biome",
+    "key_species_figure": "16,000+",
+    "key_species_label": "tree species",
+    "meters": {
+      "Temperature": [
+        4,
+        "Moderate"
+      ],
+      "Vegetation": [
+        7,
+        "Healthy"
+      ],
+      "Predators": [
+        4,
+        "Low"
+      ]
+    },
+    "facts": [
+      "Roughly 16,000 tree species have been estimated in Amazonia (ter Steege et al., 2013).",
+      "Much of the forest's rain is recycled: trees return water vapour to the air that falls again downwind.",
+      "The canopy, 30\u201345 m above the ground, holds most of the forest's animal life."
+    ],
+    "sources": [
+      "ter Steege et al. (2013) Science 342:1243092",
+      "WWF \u2013 Amazon overview",
+      "NASA Earth Observatory"
+    ]
+  },
+  "visual": {
+    "accent": [
+      0.47,
+      0.82,
+      0.62
+    ],
+    "sky_top": [
+      0.6,
+      0.72,
+      0.7
+    ],
+    "sky_horizon": [
+      0.72,
+      0.79,
+      0.66
+    ],
+    "fog_color": [
+      0.66,
+      0.73,
+      0.6
+    ],
+    "fog_density": 0.01,
+    "sun_color": [
+      1.0,
+      0.92,
+      0.74
+    ],
+    "sun_hpr": [
+      35,
+      -30,
+      0
+    ],
+    "sun_strength": 2.1,
+    "ambient": [
+      0.24,
+      0.29,
+      0.22
+    ],
+    "ground": [
+      [
+        0.17,
+        0.22,
+        0.1
+      ],
+      [
+        0.24,
+        0.3,
+        0.13
+      ],
+      [
+        0.3,
+        0.27,
+        0.16
+      ]
+    ],
+    "terrain_height": 3.5,
+    "terrain_scale": 0.035,
+    "water_color": [
+      0.2,
+      0.27,
+      0.2,
+      0.82
+    ],
+    "water_level": -0.7,
+    "vegetation": [
+      {
+        "type": "rainforest_tree",
+        "count": 110
+      },
+      {
+        "type": "emergent_tree",
+        "count": 10
+      },
+      {
+        "type": "palm",
+        "count": 45
+      },
+      {
+        "type": "fern",
+        "count": 340
+      },
+      {
+        "type": "bush",
+        "count": 170
+      }
+    ],
+    "rocks": 25,
+    "particles": [
+      {
+        "type": "dust",
+        "count": 90
+      }
+    ],
+    "light_rays": true,
+    "camera": {
+      "pitch": 9,
+      "dist": 24
+    },
+    "exposure": 1.0,
+    "saturation": 1.0,
+    "sky_light": 0.75,
+    "ground_bounce": 0.6,
+    "water_reflections": {
+      "color": [
+        0.16,
+        0.2,
+        0.14,
+        0.96
+      ],
+      "resolution": 0.5
+    },
+    "cinematic": {
+      "tone_mapping": "agx",
+      "punch": 0.6,
+      "exposure": 1.25,
+      "environment_strength": 1.0,
+      "environment": {
+        "sky": 1.0,
+        "glow": 1.0,
+        "ground_sun": 0.5,
+        "canopy": {
+          "elevation": [
+            4,
+            75
+          ],
+          "cover": 0.72,
+          "color": [
+            0.16,
+            0.3,
+            0.08
+          ],
+          "translucent": [
+            0.55,
+            0.75,
+            0.15
+          ],
+          "glow": 0.45,
+          "seed": 3
+        }
+      },
+      "fog": {
+        "sun_glow": 0.55,
+        "sun_color": [
+          0.95,
+          0.9,
+          0.7
+        ],
+        "height_falloff": 6.0,
+        "base_height": 0.0
+      },
+      "post": {
+        "ao": 0.6,
+        "ao_radius": 0.9,
+        "bloom": 0.4,
+        "bloom_threshold": 0.7,
+        "shafts": 0.6,
+        "shaft_length": 0.85,
+        "shaft_color": [
+          1.0,
+          0.93,
+          0.7
+        ],
+        "contrast": 0.4,
+        "saturation": 1.0,
+        "split_tone": 0.1,
+        "vignette": 0.35
+      },
+      "shafts": {
+        "count": 22,
+        "length": 50,
+        "strength": 0.16,
+        "color": [
+          1.0,
+          0.94,
+          0.75
+        ]
+      }
+    },
+    "horizon_hills": {
+      "style": "mountains",
+      "radius": [
+        150,
+        430
+      ],
+      "height": [
+        12,
+        52
+      ],
+      "color": [
+        0.07,
+        0.13,
+        0.06
+      ],
+      "snow_line": 9,
+      "massifs": 4,
+      "haze": 0.65,
+      "rugged": 0.35
+    },
+    "wind": {
+      "strength": 0.07,
+      "speed": 1.1,
+      "turbulence": 0.25,
+      "dir_deg": 30
+    },
+    "relief": 2.2,
+    "relief_scale": 0.009,
+    "relief_shore": 16.0
+  },
+  "audio": {
+    "ambient": "amazon",
+    "music": "forest"
+  },
+  "producer": {
+    "name": "Leaves & fruit",
+    "growth_rate": 0.32,
+    "capacity": 42,
+    "temp_optimum": 27,
+    "temp_tolerance": 7
+  },
+  "chapters": [
+    {
+      "title": "Location",
+      "body": "Spanning nine countries across the Amazon Basin of South America, the forest is drained by the largest river system on Earth.",
+      "narration": "amazon_intro_1"
+    },
+    {
+      "title": "Climate",
+      "body": "Warm and wet all year. Temperatures hover near 27\u00b0C and humidity rarely falls below 75%. Rain arrives in heavy afternoon bursts.",
+      "narration": "amazon_intro_2"
+    },
+    {
+      "title": "Biodiversity",
+      "body": "One in ten known species on Earth lives here, including an estimated 16,000 species of tree.",
+      "narration": "amazon_intro_3"
+    },
+    {
+      "title": "Food web",
+      "body": "Leaves and fruit feed capybaras, tapirs, monkeys and macaws. Jaguars and harpy eagles sit at the top of the web.",
+      "narration": "amazon_intro_4"
+    },
+    {
+      "title": "Relationships",
+      "body": "Seed dispersers plant the forest; predators keep grazers moving so no area is stripped bare.",
+      "narration": "amazon_intro_5"
+    }
+  ],
+  "narration": {
+    "intro": [
+      {
+        "id": "amazon_intro_1",
+        "text": "Across the heart of South America, a single forest stretches over nine countries. It is drained by a river that carries more water than the next seven largest rivers combined."
+      },
+      {
+        "id": "amazon_intro_2",
+        "text": "Here, there are no real seasons of cold. The air is warm and heavy, and almost every afternoon the sky breaks open with rain."
+      },
+      {
+        "id": "amazon_intro_3",
+        "text": "This warmth and water fuel life on an extraordinary scale. Scientists estimate that sixteen thousand species of tree grow in the Amazon alone."
+      },
+      {
+        "id": "amazon_intro_4",
+        "text": "Leaves and fruit feed the grazers and the climbers. Above them, the jaguar and the harpy eagle hunt, and their presence shapes the behaviour of everything below."
+      },
+      {
+        "id": "amazon_intro_5",
+        "text": "Nothing here lives alone. Macaws scatter seeds, predators keep herds on the move, and in doing so, the forest renews itself."
+      }
+    ],
+    "environment": {
+      "id": "amazon_env",
+      "text": "You are standing on the forest floor, beside a slow, dark river. Every animal you see is following its own rules: searching for food, avoiding danger, and raising the next generation."
+    },
+    "lab": {
+      "id": "amazon_lab",
+      "text": "In the laboratory, you control the climate. Change the temperature, the rainfall or the food supply, and watch how each population responds over time."
+    },
+    "species": {
+      "jaguar": {
+        "id": "amazon_sp_jaguar",
+        "text": "The jaguar is the largest cat in the Americas. Its bite is strong enough to pierce a turtle's shell, and unlike most cats, it is a confident swimmer."
+      },
+      "capybara": {
+        "id": "amazon_sp_capybara",
+        "text": "The capybara is the world's largest rodent. It lives in family groups near water, and slips beneath the surface when danger approaches."
+      },
+      "tapir": {
+        "id": "amazon_sp_tapir",
+        "text": "The lowland tapir is a quiet giant of the forest floor. By eating fruit and travelling long distances, it spreads the seeds of many trees."
+      },
+      "howler": {
+        "id": "amazon_sp_howler",
+        "text": "Howler monkeys spend almost their entire lives in the canopy. Their calls can carry for kilometres through the trees at dawn."
+      },
+      "macaw": {
+        "id": "amazon_sp_macaw",
+        "text": "Scarlet macaws travel in pairs and noisy flocks, cracking hard nuts with their powerful beaks, and dropping seeds far from the parent tree."
+      },
+      "harpy": {
+        "id": "amazon_sp_harpy",
+        "text": "The harpy eagle is one of the most powerful birds of prey on Earth. It hunts monkeys and sloths, plucking them straight from the canopy."
+      }
+    }
+  },
+  "species": [
+    {
+      "id": "capybara",
+      "name": "Capybara",
+      "scientific_name": "Hydrochoerus hydrochaeris",
+      "role": "herbivore",
+      "zone": "land",
+      "speed": 14,
+      "sight": 11,
+      "max_energy": 90,
+      "metabolism": 7,
+      "bite": 22,
+      "prey_energy": 85,
+      "maturity_age": 10,
+      "max_age": 90,
+      "reproduce_energy": 62,
+      "reproduce_cooldown": 12,
+      "litter_size": 2,
+      "temp_optimum": 27,
+      "temp_tolerance": 7,
+      "water_need": 0.8,
+      "initial_count": 22,
+      "max_population": 80,
+      "body": "quadruped",
+      "color": [
+        0.45,
+        0.32,
+        0.22
+      ],
+      "accent": [
+        0.3,
+        0.21,
+        0.15
+      ],
+      "scale": 0.8,
+      "info": {
+        "status": "Least Concern",
+        "diet": "Grasses and aquatic plants",
+        "size": "1.0\u20131.3 m long",
+        "fact": "Can stay underwater for up to five minutes."
+      }
+    },
+    {
+      "id": "tapir",
+      "name": "Lowland Tapir",
+      "scientific_name": "Tapirus terrestris",
+      "role": "herbivore",
+      "zone": "land",
+      "speed": 12,
+      "sight": 12,
+      "max_energy": 140,
+      "metabolism": 9,
+      "bite": 30,
+      "prey_energy": 110,
+      "maturity_age": 12,
+      "max_age": 140,
+      "reproduce_energy": 100,
+      "reproduce_cooldown": 11,
+      "litter_size": 1,
+      "temp_optimum": 26,
+      "temp_tolerance": 6,
+      "water_need": 0.7,
+      "initial_count": 10,
+      "max_population": 30,
+      "body": "quadruped",
+      "color": [
+        0.2,
+        0.18,
+        0.17
+      ],
+      "accent": [
+        0.14,
+        0.12,
+        0.11
+      ],
+      "scale": 1.3,
+      "info": {
+        "status": "Vulnerable",
+        "diet": "Fruit, leaves and shoots",
+        "size": "1.8\u20132.5 m long",
+        "fact": "Often called the 'gardener of the forest' for dispersing seeds."
+      },
+      "defense": 0.7
+    },
+    {
+      "id": "howler",
+      "name": "Red Howler Monkey",
+      "scientific_name": "Alouatta seniculus",
+      "role": "herbivore",
+      "zone": "canopy",
+      "speed": 10,
+      "sight": 10,
+      "max_energy": 80,
+      "metabolism": 6,
+      "bite": 18,
+      "prey_energy": 55,
+      "maturity_age": 10,
+      "max_age": 110,
+      "reproduce_energy": 58,
+      "reproduce_cooldown": 8,
+      "litter_size": 1,
+      "temp_optimum": 27,
+      "temp_tolerance": 6,
+      "water_need": 0.4,
+      "initial_count": 14,
+      "max_population": 45,
+      "body": "monkey",
+      "color": [
+        0.62,
+        0.27,
+        0.13
+      ],
+      "accent": [
+        0.42,
+        0.18,
+        0.09
+      ],
+      "scale": 0.6,
+      "info": {
+        "status": "Least Concern",
+        "diet": "Leaves, fruit and flowers",
+        "size": "50\u201370 cm + tail",
+        "fact": "Its enlarged hyoid bone amplifies its roar."
+      },
+      "defense": 0.3
+    },
+    {
+      "id": "macaw",
+      "name": "Scarlet Macaw",
+      "scientific_name": "Ara macao",
+      "role": "herbivore",
+      "zone": "air",
+      "speed": 26,
+      "sight": 16,
+      "max_energy": 60,
+      "metabolism": 5,
+      "bite": 15,
+      "prey_energy": 30,
+      "maturity_age": 10,
+      "max_age": 120,
+      "reproduce_energy": 45,
+      "reproduce_cooldown": 14,
+      "litter_size": 2,
+      "temp_optimum": 27,
+      "temp_tolerance": 7,
+      "water_need": 0.3,
+      "initial_count": 14,
+      "max_population": 40,
+      "body": "bird",
+      "color": [
+        0.86,
+        0.12,
+        0.1
+      ],
+      "accent": [
+        0.15,
+        0.35,
+        0.8
+      ],
+      "scale": 0.5,
+      "info": {
+        "status": "Least Concern",
+        "diet": "Seeds, nuts and fruit",
+        "size": "\u224880 cm including tail",
+        "fact": "Eats clay at riverbanks, possibly to obtain sodium."
+      }
+    },
+    {
+      "id": "jaguar",
+      "name": "Jaguar",
+      "scientific_name": "Panthera onca",
+      "role": "carnivore",
+      "zone": "land",
+      "diet": [
+        "capybara",
+        "tapir"
+      ],
+      "speed": 22,
+      "sight": 18,
+      "max_energy": 160,
+      "metabolism": 4.5,
+      "prey_energy": 120,
+      "maturity_age": 18,
+      "max_age": 160,
+      "reproduce_energy": 105,
+      "reproduce_cooldown": 20,
+      "litter_size": 2,
+      "catch_chance": 0.45,
+      "temp_optimum": 26,
+      "temp_tolerance": 8,
+      "water_need": 0.4,
+      "initial_count": 5,
+      "max_population": 12,
+      "body": "cat",
+      "color": [
+        0.8,
+        0.6,
+        0.28
+      ],
+      "accent": [
+        0.2,
+        0.14,
+        0.08
+      ],
+      "scale": 1.1,
+      "info": {
+        "status": "Near Threatened",
+        "diet": "Capybara, peccary, caiman, tapir",
+        "size": "1.1\u20131.9 m + tail",
+        "fact": "Has the strongest bite relative to size of any big cat."
+      }
+    },
+    {
+      "id": "harpy",
+      "name": "Harpy Eagle",
+      "scientific_name": "Harpia harpyja",
+      "role": "carnivore",
+      "zone": "air",
+      "diet": [
+        "howler",
+        "macaw"
+      ],
+      "speed": 30,
+      "sight": 22,
+      "max_energy": 110,
+      "metabolism": 3.5,
+      "prey_energy": 80,
+      "maturity_age": 20,
+      "max_age": 170,
+      "reproduce_energy": 75,
+      "reproduce_cooldown": 22,
+      "litter_size": 1,
+      "catch_chance": 0.4,
+      "temp_optimum": 27,
+      "temp_tolerance": 7,
+      "water_need": 0.2,
+      "initial_count": 4,
+      "max_population": 8,
+      "body": "raptor",
+      "color": [
+        0.42,
+        0.42,
+        0.44
+      ],
+      "accent": [
+        0.92,
+        0.92,
+        0.9
+      ],
+      "scale": 0.75,
+      "info": {
+        "status": "Vulnerable",
+        "diet": "Sloths and monkeys",
+        "size": "Wingspan \u22482 m",
+        "fact": "Its rear talons can be as long as a grizzly bear's claws."
+      }
+    }
+  ]
+}

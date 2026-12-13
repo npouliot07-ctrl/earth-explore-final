@@ -1,0 +1,33 @@
+{
+  "id": "savannah_termite_mound_a",
+  "name": "Cathedral termite mound",
+  "type": "3d",
+  "source": "Generated for ECO EXPLORE by tools/envgen (procedural, Blender) - original, licence-free",
+  "maps": {
+    "base": "base.jpg",
+    "normal": "normal.jpg",
+    "orm": "orm.jpg"
+  },
+  "lods": [
+    {
+      "file": "lod0.bam",
+      "triangles": 3000,
+      "size_m": [
+        2.355,
+        2.352,
+        3.371
+      ],
+      "glb": "lod0.glb"
+    },
+    {
+      "file": "lod1.bam",
+      "triangles": 1050,
+      "size_m": [
+        2.352,
+        2.323,
+        3.355
+      ],
+      "glb": "lod1.glb"
+    }
+  ]
+}

@@ -1,0 +1,1713 @@
+{
+  "_note": "Optional photoscanned dressing per ecosystem (Quixel Megascans, converted with tools/megascans_import.py into assets/scans/, which is not committed). Missing scans are skipped and the procedural assets are used instead.",
+  "savannah": {
+    "ground": {
+      "id": "dry_soil_ground_vl0heh2g",
+      "tile_m": 2.6,
+      "vertex_colour_mix": 0.3,
+      "macro_scale": 0.09,
+      "tint": [
+        0.92,
+        0.88,
+        0.84
+      ],
+      "free": "free_savannah_soil",
+      "free_opts": {}
+    },
+    "rocks": [
+      {
+        "id": "shrubland_african_rock_boulder_sandstone_medium_02_yethben",
+        "count": 14,
+        "scale": [
+          1.2,
+          3.2
+        ],
+        "embed": 0.3,
+        "replaces": [
+          "rocks"
+        ],
+        "tint": [
+          1.25,
+          1.22,
+          1.2
+        ],
+        "free": "savannah_boulder",
+        "free_opts": {
+          "scale": [
+            1.002,
+            2.672
+          ]
+        }
+      },
+      {
+        "id": "sandstone_boulder_vmjjfei",
+        "count": 30,
+        "scale": [
+          0.8,
+          1.8
+        ],
+        "embed": 0.35,
+        "tint": [
+          0.82,
+          0.8,
+          0.8
+        ],
+        "free": "savannah_boulder",
+        "free_opts": {
+          "scale": [
+            0.599,
+            1.349
+          ]
+        }
+      },
+      {
+        "id": "sandstone_boulder_vmjjfei",
+        "count": 90,
+        "scale": [
+          0.12,
+          0.35
+        ],
+        "embed": 0.2,
+        "near_water": true,
+        "tint": [
+          0.7,
+          0.66,
+          0.62
+        ],
+        "free": "savannah_boulder",
+        "free_opts": {
+          "scale": [
+            0.09,
+            0.262
+          ]
+        }
+      },
+      {
+        "id": "savannah_termite_mound_a",
+        "count": 10,
+        "scale": [
+          0.8,
+          1.3
+        ],
+        "embed": 0.05,
+        "avoid_center": 14
+      },
+      {
+        "id": "savannah_termite_mound_b",
+        "count": 22,
+        "scale": [
+          0.7,
+          1.2
+        ],
+        "embed": 0.05,
+        "avoid_center": 10
+      },
+      {
+        "id": "savannah_boulder",
+        "count": 16,
+        "scale": [
+          0.6,
+          1.3
+        ],
+        "embed": 0.2
+      },
+      {
+        "id": "savannah_deadwood_a",
+        "count": 24,
+        "scale": [
+          0.7,
+          1.3
+        ],
+        "embed": 0.04,
+        "avoid_center": 8
+      },
+      {
+        "id": "savannah_deadwood_b",
+        "count": 14,
+        "scale": [
+          0.7,
+          1.2
+        ],
+        "embed": 0.04,
+        "where": "on_patches"
+      },
+      {
+        "id": "savannah_boulder",
+        "count": 40,
+        "scale": [
+          0.12,
+          0.3
+        ],
+        "embed": 0.15,
+        "where": "on_patches"
+      }
+    ],
+    "heroes": [
+      {
+        "id": "savannah_kopje_a",
+        "count": 2,
+        "ring": [
+          34,
+          60
+        ],
+        "scale": [
+          0.9,
+          1.2
+        ],
+        "start_deg": 70
+      },
+      {
+        "id": "savannah_kopje_b",
+        "count": 3,
+        "ring": [
+          70,
+          120
+        ],
+        "scale": [
+          1.0,
+          1.5
+        ],
+        "start_deg": 160
+      }
+    ],
+    "plants": [
+      {
+        "id": "dry_grass_tbbqejqr",
+        "count": 2500,
+        "inner": 72,
+        "scale": [
+          1.0,
+          1.7
+        ],
+        "cell_m": 14,
+        "lod_m": [
+          12,
+          28
+        ],
+        "where": "off_patches",
+        "free": "free_grass_clump",
+        "free_opts": {
+          "scale": [
+            0.813,
+            1.383
+          ]
+        }
+      }
+    ],
+    "cards": [
+      {
+        "id": "dry_grass_ombmz2",
+        "count": 26000,
+        "inner": 75,
+        "height": [
+          0.4,
+          1.5
+        ],
+        "width": 1.0,
+        "cell_m": 12,
+        "draw_m": 75,
+        "replaces": [
+          "grass"
+        ],
+        "where": "off_patches",
+        "free": "free_grass_cards",
+        "free_opts": {
+          "grid": [
+            4,
+            1
+          ],
+          "count": 36400,
+          "width": 1.3
+        }
+      },
+      {
+        "id": "dry_grass_ombmz2",
+        "count": 9000,
+        "inner": 132,
+        "height": [
+          0.7,
+          1.35
+        ],
+        "width": 1.0,
+        "cell_m": 22,
+        "draw_m": 140,
+        "free": "free_grass_cards",
+        "free_opts": {
+          "grid": [
+            4,
+            1
+          ],
+          "count": 12600,
+          "width": 1.3
+        }
+      }
+    ],
+    "trees": [
+      {
+        "species": "acacia",
+        "count": 30,
+        "scale": [
+          0.85,
+          1.25
+        ],
+        "avoid_center": 24,
+        "replaces": [
+          "acacia"
+        ]
+      },
+      {
+        "species": "baobab",
+        "count": 7,
+        "scale": [
+          0.85,
+          1.15
+        ],
+        "avoid_center": 34
+      },
+      {
+        "species": "bush",
+        "count": 110,
+        "scale": [
+          0.7,
+          1.4
+        ],
+        "avoid_center": 20,
+        "replaces": [
+          "dry_bush"
+        ]
+      }
+    ],
+    "patches": {
+      "count": 18,
+      "near": 4,
+      "near_inner": 24,
+      "inner": 72,
+      "radius": [
+        3,
+        7
+      ],
+      "avoid_center": 7
+    }
+  },
+  "amazon": {
+    "ground": {
+      "id": "amazon_leaf_litter",
+      "tile_m": 2.2,
+      "vertex_colour_mix": 0.45,
+      "macro_scale": 0.12,
+      "tint": [
+        0.85,
+        0.82,
+        0.78
+      ]
+    },
+    "rocks": [
+      {
+        "id": "forest_terrain_tletcalfa",
+        "count": 260,
+        "scale": [
+          1.0,
+          1.8
+        ],
+        "embed": 0.35,
+        "replaces": [
+          "rocks"
+        ],
+        "tint": [
+          0.95,
+          0.9,
+          0.85
+        ],
+        "free": "amazon_root_patch",
+        "free_opts": {
+          "count": 156,
+          "scale": [
+            0.544,
+            0.979
+          ]
+        }
+      },
+      {
+        "id": "nordic_forest_ground_patch_root_tkwqbbofa",
+        "count": 160,
+        "scale": [
+          1.0,
+          1.7
+        ],
+        "embed": 0.35,
+        "free": "amazon_root_patch",
+        "free_opts": {
+          "scale": [
+            0.315,
+            0.535
+          ]
+        }
+      },
+      {
+        "id": "forest_rocky_ground_wc2hbd0",
+        "count": 40,
+        "scale": [
+          0.8,
+          1.4
+        ],
+        "embed": 0.3,
+        "free": "amazon_mossy_boulder_a",
+        "free_opts": {
+          "scale": [
+            1.344,
+            2.352
+          ]
+        }
+      },
+      {
+        "id": "broken_tree_branches_qdhxa",
+        "count": 30,
+        "scale": [
+          0.7,
+          1.1
+        ],
+        "embed": 0.15,
+        "free": "amazon_branch_b",
+        "free_opts": {
+          "scale": [
+            1.822,
+            2.863
+          ]
+        }
+      },
+      {
+        "id": "mossy_tree_branch_qdups",
+        "count": 120,
+        "scale": [
+          0.8,
+          1.6
+        ],
+        "embed": 0.25,
+        "free": "amazon_branch_a",
+        "free_opts": {
+          "scale": [
+            0.258,
+            0.516
+          ]
+        }
+      },
+      {
+        "id": "mossy_tree_stump_qdyf7",
+        "count": 16,
+        "scale": [
+          0.9,
+          1.4
+        ],
+        "embed": 0.12,
+        "free": "amazon_stump",
+        "free_opts": {
+          "scale": [
+            0.613,
+            0.954
+          ]
+        }
+      },
+      {
+        "id": "fallen_pine_tree_rfgxx",
+        "count": 14,
+        "scale": [
+          1.0,
+          1.6
+        ],
+        "embed": 0.25,
+        "free": "amazon_mossy_log",
+        "free_opts": {
+          "scale": [
+            0.547,
+            0.875
+          ]
+        }
+      },
+      {
+        "id": "amazon_mossy_log",
+        "count": 18,
+        "scale": [
+          0.7,
+          1.3
+        ],
+        "embed": 0.05
+      },
+      {
+        "id": "amazon_mossy_boulder_a",
+        "count": 14,
+        "scale": [
+          0.7,
+          1.5
+        ],
+        "embed": 0.2
+      },
+      {
+        "id": "amazon_mossy_boulder_b",
+        "count": 34,
+        "scale": [
+          0.5,
+          1.3
+        ],
+        "embed": 0.2
+      }
+    ],
+    "heroes": [
+      {
+        "id": "amazon_buttress_tree_a",
+        "count": 4,
+        "ring": [
+          13,
+          32
+        ],
+        "scale": [
+          0.62,
+          0.76
+        ],
+        "start_deg": 35,
+        "sink": 0.05
+      },
+      {
+        "id": "amazon_buttress_tree_b",
+        "count": 6,
+        "ring": [
+          30,
+          64
+        ],
+        "scale": [
+          0.7,
+          0.9
+        ],
+        "start_deg": 80,
+        "sink": 0.05
+      }
+    ],
+    "plants": [
+      {
+        "id": "lady_fern_wdvlditia",
+        "count": 4000,
+        "inner": 58,
+        "scale": [
+          0.9,
+          1.6
+        ],
+        "cell_m": 22,
+        "lod_m": [
+          16,
+          40
+        ],
+        "replaces": [
+          "fern"
+        ],
+        "free": "free_fern",
+        "free_opts": {
+          "scale": [
+            0.803,
+            1.428
+          ]
+        }
+      },
+      {
+        "id": "lady_fern_wdvlditia",
+        "count": 2500,
+        "inner": 95,
+        "scale": [
+          1.0,
+          1.7
+        ],
+        "cell_m": 26,
+        "lod_m": [
+          16,
+          40
+        ],
+        "free": "free_fern",
+        "free_opts": {
+          "scale": [
+            0.893,
+            1.517
+          ]
+        }
+      },
+      {
+        "id": "xanadu_siroz",
+        "count": 1800,
+        "inner": 60,
+        "scale": [
+          1.1,
+          2.0
+        ],
+        "cell_m": 22,
+        "lod_m": [
+          16,
+          40
+        ],
+        "free": "free_philodendron",
+        "free_opts": {
+          "scale": [
+            0.913,
+            1.661
+          ]
+        }
+      },
+      {
+        "id": "xanadu_siroz",
+        "count": 600,
+        "inner": 95,
+        "scale": [
+          1.2,
+          2.0
+        ],
+        "cell_m": 26,
+        "lod_m": [
+          16,
+          40
+        ],
+        "free": "free_philodendron",
+        "free_opts": {
+          "scale": [
+            0.996,
+            1.661
+          ]
+        }
+      },
+      {
+        "id": "ground_cover_sfcnq",
+        "count": 2400,
+        "inner": 60,
+        "scale": [
+          2.2,
+          3.8
+        ],
+        "cell_m": 22,
+        "lod_m": [
+          14,
+          36
+        ],
+        "free": "free_groundcover",
+        "free_opts": {
+          "scale": [
+            1.235,
+            2.133
+          ]
+        }
+      },
+      {
+        "id": "dragon_tree_wfypejzha",
+        "count": 300,
+        "inner": 95,
+        "scale": [
+          1.3,
+          2.4
+        ],
+        "cell_m": 26,
+        "lod_m": [
+          18,
+          45
+        ],
+        "replaces": [
+          "bush"
+        ],
+        "free": "free_dragon_tree",
+        "free_opts": {
+          "scale": [
+            0.442,
+            0.816
+          ]
+        }
+      },
+      {
+        "id": "broom_creeper_xfqicgrqx",
+        "count": 70,
+        "inner": 90,
+        "scale": [
+          0.9,
+          1.3
+        ],
+        "cell_m": 26,
+        "lod_m": [
+          10,
+          30
+        ],
+        "free": "free_calathea",
+        "free_opts": {
+          "scale": [
+            3.477,
+            5.023
+          ]
+        }
+      }
+    ],
+    "cards": [
+      {
+        "id": "amazon_floor_plants",
+        "count": 9000,
+        "inner": 62,
+        "height": [
+          0.35,
+          0.8
+        ],
+        "width": 0.7,
+        "cell_m": 16,
+        "draw_m": 55,
+        "grid": [
+          4,
+          2
+        ],
+        "bare_water_margin": 0.15,
+        "replaces": []
+      }
+    ],
+    "trees": [
+      {
+        "species": "canopy_tree",
+        "count": 140,
+        "scale": [
+          1.0,
+          1.3
+        ],
+        "avoid_center": 11,
+        "replaces": [
+          "rainforest_tree"
+        ]
+      },
+      {
+        "species": "emergent_tree",
+        "count": 14,
+        "scale": [
+          1.0,
+          1.25
+        ],
+        "avoid_center": 30,
+        "replaces": [
+          "emergent_tree"
+        ]
+      },
+      {
+        "species": "canopy_tree",
+        "count": 25,
+        "inner": 56,
+        "scale": [
+          0.85,
+          1.1
+        ],
+        "avoid_center": 12
+      },
+      {
+        "species": "understory_tree",
+        "count": 125,
+        "scale": [
+          0.8,
+          1.25
+        ],
+        "avoid_center": 8
+      },
+      {
+        "species": "palm",
+        "count": 60,
+        "scale": [
+          0.8,
+          1.25
+        ],
+        "avoid_center": 8,
+        "replaces": [
+          "palm"
+        ]
+      },
+      {
+        "species": "banana",
+        "count": 80,
+        "scale": [
+          0.85,
+          1.25
+        ],
+        "avoid_center": 6
+      },
+      {
+        "species": "understory_tree",
+        "count": 90,
+        "inner": 55,
+        "scale": [
+          0.8,
+          1.2
+        ],
+        "avoid_center": 9
+      },
+      {
+        "species": "banana",
+        "count": 50,
+        "inner": 55,
+        "scale": [
+          0.85,
+          1.25
+        ],
+        "avoid_center": 8
+      },
+      {
+        "species": "palm",
+        "count": 30,
+        "inner": 55,
+        "scale": [
+          0.6,
+          1.0
+        ],
+        "avoid_center": 9
+      }
+    ]
+  },
+  "coral_reef": {
+    "ground": {
+      "id": "coral_beach_sand_tgzleibcw",
+      "tile_m": 3.0,
+      "vertex_colour_mix": 0.25,
+      "macro_scale": 0.1,
+      "tint": [
+        0.86,
+        0.82,
+        0.72
+      ],
+      "free": "free_reef_sand",
+      "free_opts": {}
+    },
+    "rocks": [
+      {
+        "id": "nordic_coastal_cliff_ulejebpfa",
+        "count": 18,
+        "scale": [
+          0.9,
+          1.7
+        ],
+        "embed": 0.4,
+        "replaces": [
+          "rocks"
+        ],
+        "tint": [
+          1.05,
+          0.92,
+          1.1
+        ],
+        "where": "on_patches",
+        "free": "free_reef_bommie",
+        "free_opts": {
+          "scale": [
+            0.527,
+            0.996
+          ]
+        }
+      },
+      {
+        "id": "thai_beach_rocks_ueukcjega",
+        "count": 40,
+        "scale": [
+          1.5,
+          3.0
+        ],
+        "embed": 0.35,
+        "tint": [
+          1.2,
+          1.05,
+          1.15
+        ],
+        "where": "on_patches",
+        "free": "reef_rock_a",
+        "free_opts": {
+          "scale": [
+            3.232,
+            6.464
+          ]
+        }
+      },
+      {
+        "id": "thai_beach_corals_pack_ufzkbcjfa",
+        "count": 72,
+        "scale": [
+          4.0,
+          8.0
+        ],
+        "embed": 0.3,
+        "tint": [
+          1.35,
+          1.0,
+          1.05
+        ],
+        "where": "on_patches",
+        "free": "reef_brain_coral_a",
+        "free_opts": {
+          "scale": [
+            1.003,
+            2.006
+          ]
+        }
+      },
+      {
+        "id": "thai_beach_corals_pack_ufzkbcjfa",
+        "count": 48,
+        "scale": [
+          3.0,
+          6.0
+        ],
+        "embed": 0.3,
+        "tint": [
+          0.95,
+          1.3,
+          1.0
+        ],
+        "where": "on_patches",
+        "free": "reef_boulder_coral_a",
+        "free_opts": {
+          "scale": [
+            0.553,
+            1.107
+          ]
+        }
+      },
+      {
+        "id": "coast_african_coral_set_02_yltqbfv",
+        "count": 56,
+        "scale": [
+          5.0,
+          10.0
+        ],
+        "embed": 0.25,
+        "tint": [
+          1.6,
+          1.2,
+          0.95
+        ],
+        "where": "on_patches",
+        "free": "reef_table_coral_a",
+        "free_opts": {
+          "scale": [
+            0.499,
+            0.998
+          ]
+        }
+      },
+      {
+        "id": "thai_beach_coral_ufglea3ga",
+        "count": 56,
+        "scale": [
+          4.0,
+          8.0
+        ],
+        "embed": 0.25,
+        "tint": [
+          1.05,
+          0.95,
+          1.1
+        ],
+        "where": "on_patches",
+        "free": "free_reef_coral_colony",
+        "free_opts": {
+          "count": 28,
+          "scale": [
+            1.013,
+            2.026
+          ]
+        }
+      },
+      {
+        "id": "thai_beach_coral_ufigdb1ga",
+        "count": 40,
+        "scale": [
+          4.0,
+          7.0
+        ],
+        "embed": 0.25,
+        "tint": [
+          1.2,
+          1.0,
+          1.3
+        ],
+        "where": "on_patches",
+        "free": "reef_leather_coral",
+        "free_opts": {
+          "scale": [
+            1.29,
+            2.258
+          ]
+        }
+      },
+      {
+        "id": "coral_stone_wfcnbfdr",
+        "count": 140,
+        "scale": [
+          1.5,
+          3.5
+        ],
+        "embed": 0.3,
+        "tint": [
+          1.2,
+          1.15,
+          1.1
+        ],
+        "free": "reef_rock_b",
+        "free_opts": {
+          "scale": [
+            0.503,
+            1.174
+          ]
+        }
+      },
+      {
+        "id": "coral_stone_wfbmej3r",
+        "count": 100,
+        "scale": [
+          1.5,
+          3.0
+        ],
+        "embed": 0.3,
+        "tint": [
+          1.2,
+          1.15,
+          1.1
+        ],
+        "free": "reef_rock_b",
+        "free_opts": {
+          "scale": [
+            0.347,
+            0.694
+          ]
+        }
+      },
+      {
+        "id": "starfish_ue2jfgyjw",
+        "count": 70,
+        "scale": [
+          1.6,
+          2.6
+        ],
+        "embed": 0.15,
+        "free": "reef_starfish",
+        "free_opts": {
+          "scale": [
+            0.558,
+            0.907
+          ]
+        }
+      },
+      {
+        "id": "reef_bommie_a",
+        "count": 12,
+        "scale": [
+          0.9,
+          1.6
+        ],
+        "embed": 0.1,
+        "where": "on_patches"
+      },
+      {
+        "id": "reef_bommie_b",
+        "count": 12,
+        "scale": [
+          0.9,
+          1.5
+        ],
+        "embed": 0.1,
+        "where": "on_patches"
+      },
+      {
+        "id": "reef_brain_coral_a",
+        "count": 70,
+        "scale": [
+          0.7,
+          1.8
+        ],
+        "embed": 0.08,
+        "where": "on_patches",
+        "replaces": [
+          "brain_coral"
+        ]
+      },
+      {
+        "id": "reef_brain_coral_b",
+        "count": 60,
+        "scale": [
+          0.7,
+          1.6
+        ],
+        "embed": 0.08,
+        "where": "on_patches"
+      },
+      {
+        "id": "reef_boulder_coral_a",
+        "count": 40,
+        "scale": [
+          0.8,
+          1.9
+        ],
+        "embed": 0.1,
+        "where": "on_patches"
+      },
+      {
+        "id": "reef_boulder_coral_b",
+        "count": 30,
+        "scale": [
+          0.7,
+          1.6
+        ],
+        "embed": 0.1,
+        "where": "on_patches"
+      },
+      {
+        "id": "reef_table_coral_a",
+        "count": 34,
+        "scale": [
+          1.0,
+          1.8
+        ],
+        "embed": 0.02,
+        "where": "on_patches",
+        "replaces": [
+          "table_coral"
+        ],
+        "tint": [
+          1.25,
+          1.05,
+          0.8
+        ]
+      },
+      {
+        "id": "reef_table_coral_b",
+        "count": 28,
+        "scale": [
+          0.9,
+          1.6
+        ],
+        "embed": 0.02,
+        "where": "on_patches",
+        "tint": [
+          0.9,
+          1.15,
+          1.05
+        ]
+      },
+      {
+        "id": "reef_leather_coral",
+        "count": 60,
+        "scale": [
+          0.6,
+          1.4
+        ],
+        "embed": 0.04,
+        "where": "on_patches",
+        "sway": "soft_coral",
+        "sway_stiffness": 0.35
+      },
+      {
+        "id": "reef_seagrass",
+        "count": 1300,
+        "scale": [
+          1.0,
+          1.6
+        ],
+        "embed": 0.03,
+        "where": "off_patches",
+        "sway": "seagrass",
+        "replaces": [
+          "kelp"
+        ]
+      }
+    ],
+    "heroes": [
+      {
+        "id": "scone_barge_wreck",
+        "count": 1,
+        "ring": [
+          30,
+          36
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "start_deg": 210,
+        "bury_footprint": true,
+        "sink": 0.35,
+        "free": "free_reef_wreck",
+        "free_opts": {
+          "scale": [
+            1.25,
+            1.25
+          ]
+        }
+      },
+      {
+        "id": "reef_spur_a",
+        "count": 4,
+        "ring": [
+          14,
+          38
+        ],
+        "scale": [
+          0.9,
+          1.3
+        ],
+        "start_deg": 20,
+        "bury_footprint": true,
+        "sink": 0.25
+      },
+      {
+        "id": "reef_spur_b",
+        "count": 6,
+        "ring": [
+          32,
+          70
+        ],
+        "scale": [
+          0.9,
+          1.4
+        ],
+        "start_deg": 50,
+        "bury_footprint": true,
+        "sink": 0.25
+      }
+    ],
+    "plants": [],
+    "cards": [
+      {
+        "id": "dry_grass_ombmz2",
+        "count": 2500,
+        "inner": 52,
+        "height": [
+          0.25,
+          0.6
+        ],
+        "width": 0.8,
+        "cell_m": 16,
+        "draw_m": 55,
+        "tint": [
+          0.32,
+          0.7,
+          0.42
+        ],
+        "where": "off_patches",
+        "free": "free_grass_cards",
+        "free_opts": {
+          "grid": [
+            4,
+            1
+          ],
+          "count": 3500,
+          "width": 1.04
+        }
+      },
+      {
+        "id": "seaweed_rdchrha2",
+        "count": 1800,
+        "inner": 50,
+        "height": [
+          0.5,
+          1.2
+        ],
+        "width": 0.55,
+        "cell_m": 16,
+        "draw_m": 55,
+        "grid": [
+          4,
+          2
+        ],
+        "tint": [
+          1.1,
+          0.95,
+          1.0
+        ],
+        "where": "on_patches",
+        "free": "free_seaweed_cards",
+        "free_opts": {
+          "grid": [
+            2,
+            1
+          ]
+        }
+      },
+      {
+        "id": "seaweed_rejizna2",
+        "count": 1500,
+        "inner": 50,
+        "height": [
+          0.6,
+          1.3
+        ],
+        "width": 0.6,
+        "cell_m": 16,
+        "draw_m": 55,
+        "grid": [
+          3,
+          2
+        ],
+        "tint": [
+          1.1,
+          0.95,
+          1.0
+        ],
+        "where": "on_patches",
+        "free": "free_seaweed_cards",
+        "free_opts": {
+          "grid": [
+            2,
+            1
+          ]
+        }
+      }
+    ],
+    "trees": [
+      {
+        "species": "staghorn",
+        "count": 77,
+        "scale": [
+          1.3,
+          2.0
+        ],
+        "avoid_center": 4,
+        "sink": 0.05,
+        "tint": [
+          1.1,
+          0.8,
+          0.5
+        ],
+        "replaces": [
+          "branch_coral"
+        ],
+        "where": "on_patches"
+      },
+      {
+        "species": "staghorn",
+        "count": 51,
+        "scale": [
+          1.3,
+          2.0
+        ],
+        "avoid_center": 4,
+        "sink": 0.05,
+        "tint": [
+          0.8,
+          0.45,
+          1.05
+        ],
+        "where": "on_patches"
+      },
+      {
+        "species": "staghorn",
+        "count": 38,
+        "scale": [
+          1.3,
+          2.0
+        ],
+        "avoid_center": 4,
+        "sink": 0.05,
+        "tint": [
+          1.25,
+          0.45,
+          0.6
+        ],
+        "where": "on_patches"
+      },
+      {
+        "species": "finger_coral",
+        "count": 70,
+        "scale": [
+          1.1,
+          1.7
+        ],
+        "avoid_center": 4,
+        "sink": 0.05,
+        "tint": [
+          1.3,
+          0.6,
+          0.3
+        ],
+        "replaces": [
+          "brain_coral"
+        ],
+        "where": "on_patches"
+      },
+      {
+        "species": "finger_coral",
+        "count": 43,
+        "scale": [
+          1.1,
+          1.7
+        ],
+        "avoid_center": 4,
+        "sink": 0.05,
+        "tint": [
+          1.2,
+          1.0,
+          0.45
+        ],
+        "where": "on_patches"
+      },
+      {
+        "species": "anemone",
+        "count": 108,
+        "scale": [
+          0.8,
+          1.25
+        ],
+        "avoid_center": 4,
+        "sink": 0.05,
+        "tint": [
+          1.1,
+          1.05,
+          0.95
+        ],
+        "where": "on_patches"
+      },
+      {
+        "species": "anemone",
+        "count": 54,
+        "scale": [
+          0.8,
+          1.25
+        ],
+        "avoid_center": 4,
+        "sink": 0.05,
+        "tint": [
+          1.2,
+          0.62,
+          0.85
+        ],
+        "where": "on_patches"
+      },
+      {
+        "species": "sea_fan",
+        "count": 72,
+        "scale": [
+          1.2,
+          2.0
+        ],
+        "avoid_center": 4,
+        "sink": 0.05,
+        "tint": [
+          0.8,
+          0.35,
+          1.05
+        ],
+        "replaces": [
+          "fan_coral"
+        ],
+        "where": "on_patches"
+      },
+      {
+        "species": "sea_fan",
+        "count": 54,
+        "scale": [
+          1.2,
+          2.0
+        ],
+        "avoid_center": 4,
+        "sink": 0.05,
+        "tint": [
+          1.3,
+          0.4,
+          0.25
+        ],
+        "where": "on_patches"
+      }
+    ],
+    "patches": {
+      "count": 20,
+      "radius": [
+        7,
+        13
+      ],
+      "inner": 48,
+      "avoid_center": 4,
+      "near": 4,
+      "near_inner": 14
+    }
+  },
+  "arctic": {
+    "ground": {
+      "id": "arctic_tundra_ground",
+      "tile_m": 3.2,
+      "vertex_colour_mix": 0.35,
+      "macro_scale": 0.1,
+      "snow_cover": [
+        0.8,
+        0.84,
+        0.9
+      ],
+      "tint": [
+        1.12,
+        1.1,
+        1.08
+      ]
+    },
+    "patches": {
+      "count": 16,
+      "near": 3,
+      "near_inner": 18,
+      "inner": 56,
+      "radius": [
+        5,
+        11
+      ],
+      "avoid_center": 5
+    },
+    "heroes": [
+      {
+        "id": "arctic_tor_b",
+        "count": 3,
+        "ring": [
+          24,
+          48
+        ],
+        "scale": [
+          0.9,
+          1.2
+        ],
+        "start_deg": 40
+      },
+      {
+        "id": "arctic_tor_a",
+        "count": 3,
+        "ring": [
+          42,
+          70
+        ],
+        "scale": [
+          1.1,
+          1.5
+        ],
+        "start_deg": 100
+      },
+      {
+        "id": "arctic_tor_c",
+        "count": 4,
+        "ring": [
+          72,
+          112
+        ],
+        "scale": [
+          1.5,
+          2.2
+        ],
+        "start_deg": 10
+      },
+      {
+        "id": "free_iceberg_a",
+        "count": 1,
+        "ring": [
+          64,
+          80
+        ],
+        "scale": [
+          0.898,
+          1.167
+        ],
+        "start_deg": 72,
+        "float": true,
+        "jitter_deg": 6,
+        "_scan": "arctic_iceberg_a",
+        "free": "arctic_iceberg_a",
+        "free_opts": {
+          "arctic_iceberg_a": {
+            "scale": [
+              1.0,
+              1.3
+            ]
+          }
+        }
+      },
+      {
+        "id": "free_iceberg_tabular",
+        "count": 1,
+        "ring": [
+          58,
+          72
+        ],
+        "scale": [
+          0.764,
+          1.07
+        ],
+        "start_deg": 108,
+        "float": true,
+        "jitter_deg": 6,
+        "_scan": "arctic_iceberg_b",
+        "free": "arctic_iceberg_b",
+        "free_opts": {
+          "arctic_iceberg_b": {
+            "scale": [
+              1.0,
+              1.4
+            ]
+          }
+        }
+      },
+      {
+        "id": "free_iceberg_a",
+        "count": 1,
+        "ring": [
+          95,
+          115
+        ],
+        "scale": [
+          1.257,
+          1.705
+        ],
+        "start_deg": 95,
+        "float": true,
+        "jitter_deg": 6,
+        "_scan": "arctic_iceberg_a",
+        "free": "arctic_iceberg_a",
+        "free_opts": {
+          "arctic_iceberg_a": {
+            "scale": [
+              1.4,
+              1.9
+            ]
+          }
+        }
+      },
+      {
+        "id": "free_iceberg_tabular",
+        "count": 1,
+        "ring": [
+          100,
+          120
+        ],
+        "scale": [
+          1.147,
+          1.529
+        ],
+        "start_deg": 55,
+        "float": true,
+        "jitter_deg": 6,
+        "_scan": "arctic_iceberg_b",
+        "free": "arctic_iceberg_b",
+        "free_opts": {
+          "arctic_iceberg_b": {
+            "scale": [
+              1.5,
+              2.0
+            ]
+          }
+        }
+      }
+    ],
+    "rocks": [
+      {
+        "id": "arctic_boulder_a",
+        "count": 14,
+        "scale": [
+          0.6,
+          1.4
+        ],
+        "embed": 0.12,
+        "replaces": [
+          "rocks"
+        ]
+      },
+      {
+        "id": "arctic_boulder_b",
+        "count": 20,
+        "scale": [
+          0.5,
+          1.2
+        ],
+        "embed": 0.1
+      },
+      {
+        "id": "arctic_boulder_c",
+        "count": 9,
+        "scale": [
+          0.8,
+          1.5
+        ],
+        "embed": 0.12
+      },
+      {
+        "id": "arctic_scree",
+        "count": 40,
+        "scale": [
+          0.7,
+          1.4
+        ],
+        "embed": 0.05,
+        "where": "off_patches"
+      },
+      {
+        "id": "arctic_ice_block",
+        "count": 22,
+        "scale": [
+          0.4,
+          1.0
+        ],
+        "embed": 0.35,
+        "near_water": true
+      },
+      {
+        "id": "arctic_ice_ridge",
+        "count": 5,
+        "scale": [
+          0.8,
+          1.2
+        ],
+        "embed": 0.15,
+        "near_water": true
+      },
+      {
+        "id": "arctic_mat_crowberry",
+        "count": 240,
+        "scale": [
+          0.6,
+          1.4
+        ],
+        "embed": 0.1,
+        "replaces": [
+          "tundra_shrub",
+          "lichen"
+        ],
+        "sway": "shrub",
+        "sway_stiffness": 0.25
+      },
+      {
+        "id": "arctic_mat_birch",
+        "count": 150,
+        "scale": [
+          0.6,
+          1.3
+        ],
+        "embed": 0.1,
+        "sway": "shrub",
+        "sway_stiffness": 0.25
+      },
+      {
+        "id": "arctic_mat_bearberry",
+        "count": 120,
+        "scale": [
+          0.6,
+          1.3
+        ],
+        "embed": 0.08,
+        "where": "off_patches",
+        "sway": "shrub",
+        "sway_stiffness": 0.25
+      },
+      {
+        "id": "arctic_mat_campion",
+        "count": 160,
+        "scale": [
+          0.6,
+          1.4
+        ],
+        "embed": 0.05,
+        "where": "off_patches",
+        "sway": "shrub",
+        "sway_stiffness": 0.25
+      },
+      {
+        "id": "arctic_cottongrass",
+        "count": 320,
+        "scale": [
+          0.8,
+          1.3
+        ],
+        "embed": 0.05,
+        "where": "on_patches",
+        "sway": "grass",
+        "sway_stiffness": 0.9
+      }
+    ]
+  }
+}

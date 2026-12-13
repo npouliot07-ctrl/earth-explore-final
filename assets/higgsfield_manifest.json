@@ -1,0 +1,574 @@
+{
+  "_note": "Assets generated with Higgsfield for EARTH EXPLORE. Run `python tools/fetch_higgsfield_assets.py` to download them into place.",
+  "images": {
+    "amazon": {
+      "job_id": "0feb0080-7abb-40e9-a021-12aff369f98f",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_211058_0feb0080-7abb-40e9-a021-12aff369f98f.png",
+      "dest": "assets/images/higgsfield/amazon.png",
+      "model": "gpt_image_2_6"
+    },
+    "savannah": {
+      "job_id": "83297cd0-b58e-469a-ab83-305656a078c0",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_211057_83297cd0-b58e-469a-ab83-305656a078c0.png",
+      "dest": "assets/images/higgsfield/savannah.png",
+      "model": "gpt_image_2_6"
+    },
+    "arctic": {
+      "job_id": "cf6fe4f6-90cb-4448-bd14-f2d8c00c36ad",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_211058_cf6fe4f6-90cb-4448-bd14-f2d8c00c36ad.png",
+      "dest": "assets/images/higgsfield/arctic.png",
+      "model": "gpt_image_2_6"
+    },
+    "coral_reef": {
+      "job_id": "35241e9a-35b3-4a60-9f56-8d2bcdf77ff8",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_211057_35241e9a-35b3-4a60-9f56-8d2bcdf77ff8.png",
+      "dest": "assets/images/higgsfield/coral_reef.png",
+      "model": "gpt_image_2_6"
+    }
+  },
+  "narration_voice": {
+    "model": "seed_audio",
+    "voice": "Arthur (preset 30fc8796-ceb6-4a66-b3a7-4a145ef7f346)",
+    "speech_rate": -8
+  },
+  "narration": {
+    "amazon_intro_2": {
+      "job_id": "b986275c-ecdb-46ab-a188-3f7305de823e",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_212518_b986275c-ecdb-46ab-a188-3f7305de823e.mp3",
+      "dest": "assets/audio/narration/amazon_intro_2.mp3"
+    },
+    "amazon_intro_4": {
+      "job_id": "ee37c207-f45a-4a60-b6bb-2c6de456de9e",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_212518_ee37c207-f45a-4a60-b6bb-2c6de456de9e.mp3",
+      "dest": "assets/audio/narration/amazon_intro_4.mp3"
+    },
+    "globe_welcome": {
+      "job_id": "13a383f9-882c-4796-8473-bd92d353cdc3",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_212614_13a383f9-882c-4796-8473-bd92d353cdc3.mp3",
+      "dest": "assets/audio/narration/globe_welcome.mp3"
+    },
+    "amazon_intro_1": {
+      "job_id": "4bdb77a7-0294-4cd7-b32a-d27f51b174f6",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_212843_4bdb77a7-0294-4cd7-b32a-d27f51b174f6.mp3",
+      "dest": "assets/audio/narration/amazon_intro_1.mp3"
+    },
+    "lab_intro": {
+      "job_id": "5717f915-2b06-4a8d-97ee-ab51b5ce7fb0",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_212843_5717f915-2b06-4a8d-97ee-ab51b5ce7fb0.mp3",
+      "dest": "assets/audio/narration/lab_intro.mp3"
+    },
+    "amazon_intro_3": {
+      "job_id": "7d1d8bb2-c414-4551-b500-7e786b881358",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_213104_7d1d8bb2-c414-4551-b500-7e786b881358.mp3",
+      "dest": "assets/audio/narration/amazon_intro_3.mp3"
+    },
+    "amazon_intro_5": {
+      "job_id": "81bebec7-a151-40c2-893a-ab89e2268933",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_213329_81bebec7-a151-40c2-893a-ab89e2268933.mp3",
+      "dest": "assets/audio/narration/amazon_intro_5.mp3"
+    },
+    "amazon_env": {
+      "job_id": "5719285d-c01b-4d15-8fff-2650fe5fe9b5",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_213329_5719285d-c01b-4d15-8fff-2650fe5fe9b5.mp3",
+      "dest": "assets/audio/narration/amazon_env.mp3"
+    },
+    "amazon_lab": {
+      "job_id": "54e592d6-7e0a-4fe7-8510-6ebaa9cf9bec",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_213414_54e592d6-7e0a-4fe7-8510-6ebaa9cf9bec.mp3",
+      "dest": "assets/audio/narration/amazon_lab.mp3"
+    },
+    "amazon_sp_jaguar": {
+      "job_id": "5a5b6c46-235b-4401-a932-908cc06d4112",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_213414_5a5b6c46-235b-4401-a932-908cc06d4112.mp3",
+      "dest": "assets/audio/narration/amazon_sp_jaguar.mp3"
+    },
+    "amazon_sp_capybara": {
+      "job_id": "f56cef9d-124c-491d-8c8c-eb635f8ac758",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_213652_f56cef9d-124c-491d-8c8c-eb635f8ac758.mp3",
+      "dest": "assets/audio/narration/amazon_sp_capybara.mp3"
+    },
+    "amazon_sp_tapir": {
+      "job_id": "4614b806-317c-4da7-9f5e-1c82a66a133c",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_213651_4614b806-317c-4da7-9f5e-1c82a66a133c.mp3",
+      "dest": "assets/audio/narration/amazon_sp_tapir.mp3"
+    },
+    "amazon_sp_howler": {
+      "job_id": "6daa3143-1d0a-4f51-8f71-3a8010efae1a",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_214000_6daa3143-1d0a-4f51-8f71-3a8010efae1a.mp3",
+      "dest": "assets/audio/narration/amazon_sp_howler.mp3"
+    },
+    "amazon_sp_macaw": {
+      "job_id": "73d656b2-e2f2-478d-818e-31bbd5113880",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_214000_73d656b2-e2f2-478d-818e-31bbd5113880.mp3",
+      "dest": "assets/audio/narration/amazon_sp_macaw.mp3"
+    },
+    "amazon_sp_harpy": {
+      "job_id": "0f28d456-78ef-41db-a09d-52c2e502e713",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_214059_0f28d456-78ef-41db-a09d-52c2e502e713.mp3",
+      "dest": "assets/audio/narration/amazon_sp_harpy.mp3"
+    },
+    "arctic_intro_1": {
+      "job_id": "8f942296-3825-4037-8420-ec21f4391eaf",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_214100_8f942296-3825-4037-8420-ec21f4391eaf.mp3",
+      "dest": "assets/audio/narration/arctic_intro_1.mp3"
+    },
+    "arctic_intro_3": {
+      "job_id": "ea0e7502-093d-4688-8c40-8185fedb69fc",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_214207_ea0e7502-093d-4688-8c40-8185fedb69fc.mp3",
+      "dest": "assets/audio/narration/arctic_intro_3.mp3"
+    },
+    "arctic_intro_2": {
+      "job_id": "b3430f42-bcc0-4d1e-a7f4-e3994aa031f9",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_214205_b3430f42-bcc0-4d1e-a7f4-e3994aa031f9.mp3",
+      "dest": "assets/audio/narration/arctic_intro_2.mp3"
+    },
+    "arctic_intro_4": {
+      "job_id": "4a2f3832-894b-4747-9a91-b05f9e9808d1",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_214328_4a2f3832-894b-4747-9a91-b05f9e9808d1.mp3",
+      "dest": "assets/audio/narration/arctic_intro_4.mp3"
+    },
+    "arctic_intro_5": {
+      "job_id": "16bea23d-3e6c-47de-b289-2ea80dd1f996",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_214525_16bea23d-3e6c-47de-b289-2ea80dd1f996.mp3",
+      "dest": "assets/audio/narration/arctic_intro_5.mp3"
+    },
+    "arctic_env": {
+      "job_id": "d1e3d289-5136-4429-94ec-6cb1d01efa2c",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_214523_d1e3d289-5136-4429-94ec-6cb1d01efa2c.mp3",
+      "dest": "assets/audio/narration/arctic_env.mp3"
+    },
+    "arctic_lab": {
+      "job_id": "571b27b4-9543-4266-b633-5cda4eb1299a",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_214702_571b27b4-9543-4266-b633-5cda4eb1299a.mp3",
+      "dest": "assets/audio/narration/arctic_lab.mp3"
+    },
+    "arctic_sp_lemming": {
+      "job_id": "7c12d8a6-0b6d-45ad-a911-471869d59762",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_214656_7c12d8a6-0b6d-45ad-a911-471869d59762.mp3",
+      "dest": "assets/audio/narration/arctic_sp_lemming.mp3"
+    },
+    "arctic_sp_hare": {
+      "job_id": "79e36aa4-a162-4b91-875e-0f15954de39b",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_214918_79e36aa4-a162-4b91-875e-0f15954de39b.mp3",
+      "dest": "assets/audio/narration/arctic_sp_hare.mp3"
+    },
+    "arctic_sp_caribou": {
+      "job_id": "66d2ee55-5786-4acc-9b41-5fff5b33ec6d",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_214916_66d2ee55-5786-4acc-9b41-5fff5b33ec6d.mp3",
+      "dest": "assets/audio/narration/arctic_sp_caribou.mp3"
+    },
+    "arctic_sp_fox": {
+      "job_id": "390add47-d120-4b6f-b4fa-c62b081502ed",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_215304_390add47-d120-4b6f-b4fa-c62b081502ed.mp3",
+      "dest": "assets/audio/narration/arctic_sp_fox.mp3"
+    },
+    "arctic_sp_owl": {
+      "job_id": "c0ce4167-e6e1-4a5e-807c-71937116d2c2",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_215303_c0ce4167-e6e1-4a5e-807c-71937116d2c2.mp3",
+      "dest": "assets/audio/narration/arctic_sp_owl.mp3"
+    },
+    "arctic_sp_wolf": {
+      "job_id": "9cee7d79-111e-433e-b637-ea1b135f492e",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_215439_9cee7d79-111e-433e-b637-ea1b135f492e.mp3",
+      "dest": "assets/audio/narration/arctic_sp_wolf.mp3"
+    },
+    "coral_reef_intro_1": {
+      "job_id": "c362a568-f577-46ff-944a-15251b11428f",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_215439_c362a568-f577-46ff-944a-15251b11428f.mp3",
+      "dest": "assets/audio/narration/coral_reef_intro_1.mp3"
+    },
+    "coral_reef_intro_2": {
+      "job_id": "703acd9c-8d2a-4f2e-b90e-f26556e6f3ed",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_215720_703acd9c-8d2a-4f2e-b90e-f26556e6f3ed.mp3",
+      "dest": "assets/audio/narration/coral_reef_intro_2.mp3"
+    },
+    "coral_reef_intro_3": {
+      "job_id": "aabe6744-3311-466c-9cbf-3f017cc1aadc",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_215719_aabe6744-3311-466c-9cbf-3f017cc1aadc.mp3",
+      "dest": "assets/audio/narration/coral_reef_intro_3.mp3"
+    },
+    "coral_reef_intro_4": {
+      "job_id": "751c4e4a-9cd4-4b92-b0a3-b58d26711d3a",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_215823_751c4e4a-9cd4-4b92-b0a3-b58d26711d3a.mp3",
+      "dest": "assets/audio/narration/coral_reef_intro_4.mp3"
+    },
+    "coral_reef_intro_5": {
+      "job_id": "7889fe53-c29b-41b8-8afa-edcea8e032c5",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_215822_7889fe53-c29b-41b8-8afa-edcea8e032c5.mp3",
+      "dest": "assets/audio/narration/coral_reef_intro_5.mp3"
+    },
+    "coral_reef_env": {
+      "job_id": "e75ae139-2f92-4086-8614-f3c4fd1948d1",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_220143_e75ae139-2f92-4086-8614-f3c4fd1948d1.mp3",
+      "dest": "assets/audio/narration/coral_reef_env.mp3"
+    },
+    "coral_reef_lab": {
+      "job_id": "85eed671-737e-4871-ad83-cf4d78ecdf93",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_220143_85eed671-737e-4871-ad83-cf4d78ecdf93.mp3",
+      "dest": "assets/audio/narration/coral_reef_lab.mp3"
+    },
+    "coral_reef_sp_parrotfish": {
+      "job_id": "e844e2fb-9179-453e-996c-409a4bdac0d8",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_220254_e844e2fb-9179-453e-996c-409a4bdac0d8.mp3",
+      "dest": "assets/audio/narration/coral_reef_sp_parrotfish.mp3"
+    },
+    "coral_reef_sp_tang": {
+      "job_id": "f57d0b75-f904-4fe3-a3c8-83111fa97be6",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_220254_f57d0b75-f904-4fe3-a3c8-83111fa97be6.mp3",
+      "dest": "assets/audio/narration/coral_reef_sp_tang.mp3"
+    },
+    "coral_reef_sp_turtle": {
+      "job_id": "8653caf5-f037-42e7-ab87-8633e7cba57c",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_220331_8653caf5-f037-42e7-ab87-8633e7cba57c.mp3",
+      "dest": "assets/audio/narration/coral_reef_sp_turtle.mp3"
+    },
+    "coral_reef_sp_clownfish": {
+      "job_id": "704c8273-406a-4419-bd92-2c534377c703",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_220434_704c8273-406a-4419-bd92-2c534377c703.mp3",
+      "dest": "assets/audio/narration/coral_reef_sp_clownfish.mp3"
+    },
+    "coral_reef_sp_grouper": {
+      "job_id": "31d32e35-6418-472e-ac6c-2045b65150d7",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_220433_31d32e35-6418-472e-ac6c-2045b65150d7.mp3",
+      "dest": "assets/audio/narration/coral_reef_sp_grouper.mp3"
+    },
+    "coral_reef_sp_shark": {
+      "job_id": "ce4c96d4-245c-4fc0-a6ef-873a4cec2163",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_220737_ce4c96d4-245c-4fc0-a6ef-873a4cec2163.mp3",
+      "dest": "assets/audio/narration/coral_reef_sp_shark.mp3"
+    },
+    "savannah_intro_1": {
+      "job_id": "b6ed04b2-df2f-47f6-8fef-1b46eb95236a",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_220737_b6ed04b2-df2f-47f6-8fef-1b46eb95236a.mp3",
+      "dest": "assets/audio/narration/savannah_intro_1.mp3"
+    },
+    "savannah_intro_2": {
+      "job_id": "9118f656-f8b4-477b-abf3-fbc54476078f",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_220905_9118f656-f8b4-477b-abf3-fbc54476078f.mp3",
+      "dest": "assets/audio/narration/savannah_intro_2.mp3"
+    },
+    "savannah_intro_3": {
+      "job_id": "7d93d889-7cfb-4539-ac70-0f152fcf0a72",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_220905_7d93d889-7cfb-4539-ac70-0f152fcf0a72.mp3",
+      "dest": "assets/audio/narration/savannah_intro_3.mp3"
+    },
+    "savannah_intro_4": {
+      "job_id": "b536baee-2cad-4e1a-9813-21783d0262f7",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_221005_b536baee-2cad-4e1a-9813-21783d0262f7.mp3",
+      "dest": "assets/audio/narration/savannah_intro_4.mp3"
+    },
+    "savannah_intro_5": {
+      "job_id": "cb531d5c-491f-41d7-8312-6cfbf6e11cd1",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_221004_cb531d5c-491f-41d7-8312-6cfbf6e11cd1.mp3",
+      "dest": "assets/audio/narration/savannah_intro_5.mp3"
+    },
+    "savannah_env": {
+      "job_id": "2f0e4a26-a44a-409d-97af-5575ed58d1c4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_221044_2f0e4a26-a44a-409d-97af-5575ed58d1c4.mp3",
+      "dest": "assets/audio/narration/savannah_env.mp3"
+    },
+    "savannah_lab": {
+      "job_id": "f7dda19c-a2d8-4d17-985d-529c3fd53649",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_221044_f7dda19c-a2d8-4d17-985d-529c3fd53649.mp3",
+      "dest": "assets/audio/narration/savannah_lab.mp3"
+    },
+    "savannah_sp_zebra": {
+      "job_id": "c733e1f8-ed3a-4302-bb5a-7a4e08742297",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_221145_c733e1f8-ed3a-4302-bb5a-7a4e08742297.mp3",
+      "dest": "assets/audio/narration/savannah_sp_zebra.mp3"
+    },
+    "savannah_sp_gazelle": {
+      "job_id": "562a10b1-c358-4304-a671-d7d247935e42",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_221217_562a10b1-c358-4304-a671-d7d247935e42.mp3",
+      "dest": "assets/audio/narration/savannah_sp_gazelle.mp3"
+    },
+    "savannah_sp_giraffe": {
+      "job_id": "51267b86-7f05-405e-8aeb-8c01b3ea48b8",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_221217_51267b86-7f05-405e-8aeb-8c01b3ea48b8.mp3",
+      "dest": "assets/audio/narration/savannah_sp_giraffe.mp3"
+    },
+    "savannah_sp_elephant": {
+      "job_id": "158084ce-aeaf-4e10-8c68-9ec9f084a1c9",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_221319_158084ce-aeaf-4e10-8c68-9ec9f084a1c9.mp3",
+      "dest": "assets/audio/narration/savannah_sp_elephant.mp3"
+    },
+    "savannah_sp_lion": {
+      "job_id": "ff90d58b-fa71-44d0-ab18-6de95c8addf7",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_221319_ff90d58b-fa71-44d0-ab18-6de95c8addf7.mp3",
+      "dest": "assets/audio/narration/savannah_sp_lion.mp3"
+    },
+    "savannah_sp_cheetah": {
+      "job_id": "1c1b55f6-e6d1-4b8f-97a7-7f122a5b775e",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/hf_20261130_221420_1c1b55f6-e6d1-4b8f-97a7-7f122a5b775e.mp3",
+      "dest": "assets/audio/narration/savannah_sp_cheetah.mp3"
+    }
+  },
+  "benchmark_models": {
+    "red_fox.glb": {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/e2b6919b-978d-4050-aaf7-ff8cc32c02d1.glb",
+      "dest": "assets/benchmark/models/red_fox.glb",
+      "sha256": "1bd48bb17381525c5d2a18343427e326fa919c4cb5aab4ca2d22f5cc6e7ad756",
+      "bytes": 3608944
+    },
+    "white_tailed_deer.glb": {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/a105a25c-04b4-423c-836d-9e10fd5ff1a2.glb",
+      "dest": "assets/benchmark/models/white_tailed_deer.glb",
+      "sha256": "44573c2ac38a82e638d7ea60710ada899a966d7e561a03bbbb70f2b5e8e82133",
+      "bytes": 3271748
+    },
+    "brown_bear.glb": {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/8ca85bf0-44c5-463a-ac8f-d79187c745a8.glb",
+      "dest": "assets/benchmark/models/brown_bear.glb",
+      "sha256": "3b0df28f829cf64cf1beeff89e733ad694526ae69ac439ce0cd320999de09d5f",
+      "bytes": 3807484
+    },
+    "red_fox_lod1.glb": {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/9003fd98-6204-47a9-80ac-5f0815f727bb.glb",
+      "dest": "assets/benchmark/models/red_fox_lod1.glb",
+      "sha256": "ce9df2214814aadeeaaa03dba6980daf31261596bb9662f35bbcaec7a729fffc",
+      "bytes": 1242080
+    },
+    "white_tailed_deer_lod1.glb": {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/ce52b1e9-6342-49d6-849d-fb84a2147288.glb",
+      "dest": "assets/benchmark/models/white_tailed_deer_lod1.glb",
+      "sha256": "198c4208995e9666c426e53532f533ce66e98b91d8ba62710fb235cae3f81a20",
+      "bytes": 1076588
+    },
+    "brown_bear_lod1.glb": {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/dc854ae8-5c8f-46a7-ba79-3ae982c19cce.glb",
+      "dest": "assets/benchmark/models/brown_bear_lod1.glb",
+      "sha256": "dd1be30222cd8fcb0b37d65c2a9982c479d902a010482805ce60b276ec998e02",
+      "bytes": 1137828
+    },
+    "red_fox_lod2.glb": {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/88cc7d16-4f57-4958-874e-6665fc7fa5cf.glb",
+      "dest": "assets/benchmark/models/red_fox_lod2.glb",
+      "sha256": "b676eca56a09d74c7d5cc7d85e5ce42dee542f6f179d694827fd49540026f47e",
+      "bytes": 307464
+    },
+    "white_tailed_deer_lod2.glb": {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/d4f44b66-868d-4df9-a152-21e50fbbe359.glb",
+      "dest": "assets/benchmark/models/white_tailed_deer_lod2.glb",
+      "sha256": "d07f96639a03d542e67848cea8672e8b88d3177f4c9a3b549330f979531f3d44",
+      "bytes": 311740
+    },
+    "brown_bear_lod2.glb": {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/ddca9199-5e14-42c3-946e-9c319e00f7dc.glb",
+      "dest": "assets/benchmark/models/brown_bear_lod2.glb",
+      "sha256": "ca85783ca921d521ba9afbdb7bd72fdff251ada1aa59efba0627bccf87142fed",
+      "bytes": 302904
+    },
+    "red_fox_rigged.glb": {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/9f5b4683-8d96-4096-bd04-d5d76c50ab34.glb",
+      "dest": "assets/benchmark/models/red_fox_rigged.glb",
+      "sha256": "ddba534aa31da68fa978f596cdbf5dd23fa5b700838320a88ea8a85b72212c58",
+      "bytes": 1633412
+    }
+  },
+  "benchmark_screenshots": {
+    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/4fcf93ab-2117-4da2-be67-507afeed9f92.zip",
+    "note": "multi-angle inspection sheets, wireframes, textures and in-engine renders (18 MB zip)"
+  },
+  "fox_animation_video": {
+    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/f7983ef1-ebd9-4610-b100-3b6c74a1b7c3.mp4",
+    "note": "walk -> trot -> idle test render of the auto-rigged fox"
+  },
+  "species_models": {
+    "macaw": {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/2a42ba15-5f1d-4516-8a93-3e002d9284e7.glb",
+      "dest": "assets/models/macaw.glb",
+      "sha256": "5f55f482cce9c3329d04103cd8461b42c902e007195b0c45d67e52c420e304e2",
+      "bytes": 2364804,
+      "source": "Higgsfield GPT Image 2.6 reference -> Hunyuan3D v3 image-to-3D (PBR, 60k faces); textures 2K JPEG, LODs by Blender decimate"
+    },
+    "macaw_lod1": {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/f16c836e-beb0-4201-abc6-1c1d606205b2.glb",
+      "dest": "assets/models/macaw_lod1.glb",
+      "sha256": "a3dd6cd50a02a0fa1c9b720c633673f990ddac747f1695f1df58fc6d553865ea",
+      "bytes": 1442732,
+      "source": "Higgsfield GPT Image 2.6 reference -> Hunyuan3D v3 image-to-3D (PBR, 60k faces); textures 2K JPEG, LODs by Blender decimate"
+    },
+    "macaw_lod2": {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/061709c6-b9a8-45a5-a358-fe897ca4bd73.glb",
+      "dest": "assets/models/macaw_lod2.glb",
+      "sha256": "a0a7a401d23cdde49e0ad9be12d5e1e9dd6407f9b2178d51e877fb6fe086e6db",
+      "bytes": 913848,
+      "source": "Higgsfield GPT Image 2.6 reference -> Hunyuan3D v3 image-to-3D (PBR, 60k faces); textures 2K JPEG, LODs by Blender decimate"
+    },
+    "howler": {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/130197e8-deb5-48ad-8b0e-c2b71d70f918.glb",
+      "dest": "assets/models/howler.glb",
+      "sha256": "36c63a06738c423349b5b8432ceef34e9b53d5098a65ad5e50f88c66baca182a",
+      "bytes": 2083996,
+      "source": "Higgsfield GPT Image 2.6 reference -> Hunyuan3D v3 image-to-3D (PBR, 60k faces); textures 2K JPEG, LODs by Blender decimate"
+    },
+    "howler_lod1": {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/f26e49f3-2fd2-41cb-b305-fc0a4913ad52.glb",
+      "dest": "assets/models/howler_lod1.glb",
+      "sha256": "03c6cdd65e1174abd3c267e2aa6feed655e79ff3aff82c4f03a7e897acc14160",
+      "bytes": 1200556,
+      "source": "Higgsfield GPT Image 2.6 reference -> Hunyuan3D v3 image-to-3D (PBR, 60k faces); textures 2K JPEG, LODs by Blender decimate"
+    },
+    "howler_lod2": {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/af309bee-8f15-4262-9391-6964a2ca1b6e.glb",
+      "dest": "assets/models/howler_lod2.glb",
+      "sha256": "44902bd6401cf0f3cbef6698e0c22f666ca5335cd731bf517c1bca78f4f1ae8a",
+      "bytes": 780080,
+      "source": "Higgsfield GPT Image 2.6 reference -> Hunyuan3D v3 image-to-3D (PBR, 60k faces); textures 2K JPEG, LODs by Blender decimate"
+    },
+    "howler_rigged": {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/d7378251-55bc-4dfb-90be-d6826f06657e.glb",
+      "dest": "assets/models/howler_rigged.glb",
+      "sha256": "914ca6b3ecc49769de21a9d66cd46c8db1334199ed0ed155fb236d821113e6c3",
+      "bytes": 1645076,
+      "source": "Rigged in Blender from the 20k-face LOD: tools/rig_quadruped.py --profile primate --head -x --height 0.42 (30 bones; texture-seam vertices welded before heat weighting, 4 weight-smoothing passes); clips walk, run, idle"
+    },
+    "macaw_rigged": {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/35c7e70b-7855-46f5-ba2c-32e37ca7a29e.glb",
+      "dest": "assets/models/macaw_rigged.glb",
+      "sha256": "234497ea4f9202c3a58cc4549eb2f1b64ca379be1d2cf4f64274b4169d27b472",
+      "bytes": 1880280,
+      "source": "Rigged in Blender from the 20k-face LOD: tools/rig_bird.py --head -y --span 1.0 (12 bones); clips flap, glide"
+    }
+  },
+  "species_animation_video": {
+    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/34936810-23ec-44a2-95c9-2551a23c1543.mp4",
+    "note": "Preview of the howler (walk, run, idle) and macaw (flap, glide) rigs; not downloaded by the fetch tool."
+  },
+  "species_model_packs": {
+    "species_models_v1": {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/56b241bc-b852-4ecb-8b7b-3d4393b6bd4c.zip",
+      "sha256": "7f53769181f6c7383df7e257d4ed2d26a43741d32a47c4883fa2b4ef408144d5",
+      "bytes": 100753494,
+      "dest_dir": "assets/models",
+      "source": "22 species: Higgsfield GPT Image 2.6 reference -> Hunyuan3D v3 image-to-3D (PBR, 60k faces); straightened, textures 1K JPEG, LODs 20k/5k by Blender decimate; rigged by tools/rig_quadruped.py, rig_bird.py or rig_fish.py",
+      "files": {
+        "capybara.glb": "b536d377cfd792a138fd453228a114acb6fe395097b49f0267efbd10fc6964e1",
+        "capybara_lod1.glb": "195fdafa42eb72c640037c94b99745613dc04a066924a8306f74716d2c60d0b7",
+        "capybara_lod2.glb": "d92b2dcba11c9fdebd4c6280423cc25ea31ab54d7440d3a38f7ee6729a425a3b",
+        "capybara_rigged.glb": "da7a1bafdc8d674789f6eceab1f4a41c934dc1551ceb6144d3430e1dcd03ad43",
+        "tapir.glb": "b1d52d0803dd089ae880691b2049b6e193ab1bc2fd9cccde7a999a6c12a47706",
+        "tapir_lod1.glb": "836c9dc8807e5a7721e1cd7210047120d3703ecd41d5bc83ec9f7db5b66e028f",
+        "tapir_lod2.glb": "08cbbcf540180c62a3f29fb11154d0d71e3244ed4d02d7cc1b3fda992bd86234",
+        "tapir_rigged.glb": "664abb6b902735b45fe87c9e0ff6c9f4bd91e7f6bd07bf2e47dc8972a30b7544",
+        "jaguar.glb": "52b92236e3d7116b8244b6c26fecf9798f7971a7995a1d35cb09b237ffb56c52",
+        "jaguar_lod1.glb": "e5a30caa9fcea623c9a702a0d7f387dd41b84405ea7c3e0a4be64b8177c88cfb",
+        "jaguar_lod2.glb": "723b579a6d52b9248263045376220a19a513dfdcc276ea88af918b3f2619fc7c",
+        "jaguar_rigged.glb": "f7981377a4fa11b262b9dcd91409b86995a544b9907a2e10bff8bf2188f84ca8",
+        "harpy.glb": "4078cfecc7b94634ad81981078c9049a934338fd618c6fbdf3e43e4be4fe8eda",
+        "harpy_lod1.glb": "80ac7f1d95d0782ad9a6348858b324c149dddae2b7a4c330825f15d6b810a263",
+        "harpy_lod2.glb": "6a0865c8c1fbfbb2b73b5b5346ae7497bdf897665d0aa306a24e754b8a85697a",
+        "harpy_rigged.glb": "c1aa64a3f559537c001c4d3e9692fc31de0eba18a0e6f8073a93ce96944b7044",
+        "zebra.glb": "c7e6666e851252a560a4ce58736b0307e3cce620852793318ff474de4de7c0f5",
+        "zebra_lod1.glb": "94926e6dd9618d8c5f46ba1d23eef6b96ed309849ffde47190c9cbc58d4290c7",
+        "zebra_lod2.glb": "436da2bf637e84b364aea13f7e1bb011ea760dcc36578350de1adb8c607e0413",
+        "zebra_rigged.glb": "8a999ff8ff064b36860e073c5a6599d0c6a59288e33029b56cfc295aaeac26a7",
+        "gazelle.glb": "067480dfb1cc8650c266c40031237d0fb4a3e6814303bc481820b49f2b68ca27",
+        "gazelle_lod1.glb": "5a7c09458382f7d7d633b3e9a3bd5dafc220c8e7aa63089e7c353a9611a3b48f",
+        "gazelle_lod2.glb": "c5a356906a2bb581e5e93a2d847da3a7625559790716d6a2d970bb22c310ce76",
+        "gazelle_rigged.glb": "81a1ce5021bb6f4862f6bae2a76cd957abf8f135a43a47292a537ccd65ab4911",
+        "giraffe.glb": "1b00308ce120a7a63146169df07fea35bc3e1ef86b216df5e82eb7b71089d99f",
+        "giraffe_lod1.glb": "ecf57c7a0530ff2dad6f26cb24db9dd798e81501e0bdbe74e806ca0996cf3eaf",
+        "giraffe_lod2.glb": "9ed951ce2a9b53fb73925083be23580f0766790fa1da5999b08777b2f257c94e",
+        "giraffe_rigged.glb": "e9ac48d32e29ee56d115dc18467f81124eff3c2edf1fb81efca93dd546d35c41",
+        "elephant.glb": "83a301da345c82cfa4a5831565f67f520d9b767769b8cd15bbe04566fcaf0c83",
+        "elephant_lod1.glb": "a537c3548484514b6e9ffddfe5864bd003634cdb786fbe06789590a2dba70afa",
+        "elephant_lod2.glb": "aeebd2afc09d831fb01cb622267a18fb2a9bbcff5247528c69f65d8c97b26af4",
+        "elephant_rigged.glb": "66aa63ee7b77a5f5f219db9883ce0c14b9dec4ef2c8a83282de144becb273c73",
+        "lion.glb": "67111cf2ca3c3627218aec0c412e7fc148aa2adf4c48e031a604505e3f7861dd",
+        "lion_lod1.glb": "bfc0762f1f15941dec033e0899aa309f99660de438555a4e4c68f68c4644d975",
+        "lion_lod2.glb": "a4e70a00f5d11b7c92e193c7050ef59d7850ef73aedd9385b6aa9f59e268cd2c",
+        "lion_rigged.glb": "ae6a37aa77443ff8a39392a3ac2f07c4dd33e0855bea96bfa668d9736e11c444",
+        "cheetah.glb": "a270f6fd17328f3a84c3122b35f188f3473895c6f2a308954709b9c422071243",
+        "cheetah_lod1.glb": "a25c7eb828dfad5d226c25ba2023b05a5369b84dc7339c6232d817a971da624b",
+        "cheetah_lod2.glb": "d448e1c8a845d54c7c69a62e5443f7569eb08df0d471240f473456e25983259f",
+        "cheetah_rigged.glb": "90bb4f65c35162a0cfe37f9291f637f975748d1d1cd608ed2baeb0898f034be8",
+        "lemming.glb": "b289ffb2b6973d2b7b22caf75631498b3c8d6919918bff91f19c50dacdd438d4",
+        "lemming_lod1.glb": "1c9c49a29b8b3fa8790991d78b7dcee81bfc5ca92c43729bf967f1396615b755",
+        "lemming_lod2.glb": "2e1ded640f26a486666ee9b082bf2d3ab60fd09cc0d716ea1c95e275d9df100b",
+        "lemming_rigged.glb": "cdee6894fa23ad77572bdfba33332bb8272ce630c58905a297914210dbfdbe9e",
+        "hare.glb": "449427edf2db214d463ac65adc799f36f78d454490c13da68a28a154e06af023",
+        "hare_lod1.glb": "6189506e1fea68a144382e4539a1db823e775afdeccb27698da172a1c92e8ff4",
+        "hare_lod2.glb": "2827f591f8579df42c1952907628e12730c1d21effbd3786a827343925adb432",
+        "hare_rigged.glb": "08e0dc35a50a74b0cd2dcdf5e2364961853e49f963c947a6d707a7f5f3d57fb3",
+        "caribou.glb": "4ed26a58b524e13e2a76871bbdb8ba2836fb8dcd910e306a269855ed8aa44c62",
+        "caribou_lod1.glb": "3e7e4843629f4b8e3f6e6989e56855428c7c641b585977474536884543b5486c",
+        "caribou_lod2.glb": "74b8f99d7765083f00ba8d0a28fbd01a12b1b5103123f4613ef8db2cf6c9f439",
+        "caribou_rigged.glb": "4516b14c7b184616bb7be3fb13f8ec824571a2f4a4091cc3fbcb2214fd5daf07",
+        "fox.glb": "cc9fa610bffb392967d9d6b848bca9d949fcf43b30207251c84d981924856fad",
+        "fox_lod1.glb": "ca055a6672e5597c230e1941c45e0c43486aa28a634e72a8d4597dc2fc15ee7e",
+        "fox_lod2.glb": "3f0ca17c53854a4953302cb3e1ad321958f865c76d648d72a7ea3ec6eaed8d4e",
+        "fox_rigged.glb": "ff96565bd31bbb29a4105413dfa1a6e07745bff7e0319e9e452dcf3f6e6a6964",
+        "owl.glb": "e468d201d22e57afe31df39990aadbae5bff1c7cecfc4da04a12059b1802a583",
+        "owl_lod1.glb": "a86f63aa63cc4c246f52d012c13066447d153aca3e39339d4e7de5e0c18f0e8a",
+        "owl_lod2.glb": "9538ddd0b5286e536eef097d57252f6721d1f141e2f6d9a29fc5a4cec21c39f4",
+        "owl_rigged.glb": "d0c2e6928689eec93d2305c4a25c971ba1cb9a18ccf6264f1b7a31c5284a1c1e",
+        "wolf.glb": "8091c84089b1802a8057782cf1221566f77010b5a9cdc313dfc0b32726b3c379",
+        "wolf_lod1.glb": "23f60b81e0ac6d8b07a4591238dab9a5f7f4ce4c0b2cfba53d0425daa847bdcf",
+        "wolf_lod2.glb": "08d5adcb8f7cd68866833f1826d9d3b98c9bb1710291bb65a54197cb0ec5aa9d",
+        "wolf_rigged.glb": "6af479c43e2d4723393d069ada4e15b4b206a547b2faf4241fe289be76255414",
+        "tang.glb": "71af120cf422ed3926226c33f154b5fb2ba6e7b6fa7a3cb11af1deb54cb01689",
+        "tang_lod1.glb": "c2382398fbd2189ed0153d66dd11809ac470ed714bb1416e110f5292055d0d54",
+        "tang_lod2.glb": "6e6799e630dec2464eaf2765c906f22790147bf5a9edd3672fcd21da5b7a40b5",
+        "tang_rigged.glb": "86ea8b42d2508b84a305bf2ca4c8cf300f24af83619d3df77b50796e3a1d6298",
+        "parrotfish.glb": "918f9bc0aab7710c7ad94f884f8531287a686105055197ba869ae95c4c6894a1",
+        "parrotfish_lod1.glb": "9a058d5a7e21ee9f0837eedaa626c3d8b91290d830ecdd1a195643b4235af76a",
+        "parrotfish_lod2.glb": "05ba15719b588ae2cc15334923f370cb006718edc0ff206dea3d371790075587",
+        "parrotfish_rigged.glb": "09fe5c979c1e56a354c910cecb9872cf976d12e9b3b35f499cd77394e552a642",
+        "turtle.glb": "c38306cbf58f7d3476da669ad61f21cdca5343f1c3db5e62e41ed1a3af14c83e",
+        "turtle_lod1.glb": "0f4d4a03a947108d510cf0d662994ac33c76bf1a833529b977c173ca84672873",
+        "turtle_lod2.glb": "ef71196cb30f90a92deece9aaf0971d39db231fa4493a9d812cf65baafdb0f75",
+        "turtle_rigged.glb": "509f5da05c2239889afcd5f8a77cee7f27dce938b35b4a8732c77464a65b63b2",
+        "clownfish.glb": "8c25ef497db67363f295b3b63ef2c5c6d1dd3228b61b03addadbdd09cd171cfc",
+        "clownfish_lod1.glb": "5612f47597466b069e8247da25c2a38d968d47211f0d2f905b86ae6674bebe3f",
+        "clownfish_lod2.glb": "c499276e0edba8cb6349ce41532ebafb6a2d8f6474fb111ad0dd8a653dc98c08",
+        "clownfish_rigged.glb": "6aebe2f085f6704b960152b555375fc256e8ed117db3894bd7465e3aaa09e01a",
+        "grouper.glb": "b528c12a1f50b491c139313353801d2f0550420874b4bc3cb9a23964de295937",
+        "grouper_lod1.glb": "bd11bc921d704b5f4448699c9880beb4c87bd33945c101de24b1f3fd291cc100",
+        "grouper_lod2.glb": "f704c086bf8967166b1dab90ac46d61a9cfb0c75d6e26b319bc6bf12ff6ad3b7",
+        "grouper_rigged.glb": "0709ac3b3289af4ae355292737ce016fb3c7977c072d3d3b4becdaf2383a15e6",
+        "shark.glb": "0ede5254bb3bb33c8ede337c86a5155daddaa87c2657105d3cd889ef2575d488",
+        "shark_lod1.glb": "05e029822175229e49c89116f9f189f4ba9865ceb83b18b878b97a62d45d54b2",
+        "shark_lod2.glb": "2e933ddc57787cc608aed42a7c1c9584fb088f177a1d53d83fbeddd1827b6a71",
+        "shark_rigged.glb": "492fe8306d0af78e0ab9b6751bf0305c8a7b8e74544d4cd46f53318f1f6a2df6"
+      }
+    }
+  },
+  "audio_packs": {
+    "eco_audio_v3": {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/fd87c7b3-f037-4b39-b52c-4c29cf16dc85.zip",
+      "sha256": "6e12ddf25025619b1fbf756affb949bccbadeffaf7002c7e0544efd6401068b6",
+      "bytes": 14892186,
+      "dest_dir": "assets/audio",
+      "note": "Soundtracks: ElevenLabs Music v2.5 (four worlds + globe); field recordings: Mirelo text-to-audio; both via Higgsfield. Music levelled, cross-faded into seamless loops starting at a calm moment and set to -16/-17 LUFS by tools/process_music.py.",
+      "files": {
+        "music/deep.ogg": "c9a4433d3c6ec6386a6f0dc1f488272b8c1cbadd1e878135d1dbe6822378796b",
+        "music/forest.ogg": "c7249545a5b9036a856817ba5f28aee608c61bac3f192a9e9f270132def0f918",
+        "music/ice.ogg": "75571410b481c6e7a080bb749ced391cd5b48058676c63f703ca63d0b17200a5",
+        "music/orbit.ogg": "bb9dfd0a0f5f03447ffe09908c8a23a05f9902aafd249f986a43178460d224d9",
+        "music/plains.ogg": "f6fcf2e9bf19221fdaac247182dc0f83da7e4343636e68d61ca85b39659ecae0",
+        "ambient/amazon_field.ogg": "29bb92ce80ce600ed1e18d25763d1a7275c10a12f4b7ec0b558012e442677e2d",
+        "ambient/arctic_field.ogg": "526deef709df12f55c842397cc54541179e7e5c6deca5ef5068c3c08a6b3137d",
+        "ambient/reef_field.ogg": "5c6ded8384c1eae23ab467311bcbf99850847b13d210980dddc050a84839f851",
+        "ambient/savannah_field.ogg": "dde657d75f3e5ba534b570eab1308d0473f0ba0c77d904d1dda333dad0b535a4"
+      }
+    }
+  },
+  "free_asset_packs": {
+    "eco_free_assets_v3": {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/198beec1-d9d6-4e4d-b87b-d54a478dcc7c.zip",
+      "sha256": "0718e22afffad7f5cd8270be2a690c00ab48d96fa2b8fced0c36d0cd22cc2840",
+      "bytes": 17937346,
+      "marker": "assets/env/.free_assets_version",
+      "note": "Licence-free stand-ins for the Quixel scans: plant and ground textures by gpt-image-2, icebergs / reef bommie / coral colony / boat wreck by Hunyuan3D v3 (both via Higgsfield), built into app assets by tools/free_pack/build_free_pack.py; also the globe soundtrack (ElevenLabs Music v2.5)."
+    }
+  },
+  "texture_sources": {
+    "eco_textures_v1": {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JysS9mru8cQMY8SEFLHPy8mmLG/94db2a15-d285-49a3-a757-691e0da6b5bb.zip",
+      "sha256": "bfe9052a9c62fda07418645f6ebc9896a6dff27d5ba3be919f5cb157d5bc0e4e",
+      "bytes": 16508409,
+      "note": "Source cut-outs and ground tiles for tools/free_pack/build_free_pack.py (not needed to run the app)."
+    }
+  }
+}
