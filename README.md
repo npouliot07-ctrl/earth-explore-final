@@ -6,9 +6,7 @@
 
 ## Description
 
-Earth Explore is a 3D app, written in Python, that lets you explore four of Earth's ecosystems: the Amazon Rainforest, the African Savannah, the Arctic Tundra and a Coral Reef.
-
-You spin a 3D globe, pick a place, listen to a narrated introduction, and then walk around a living 3D world full of animals. Every animal is part of a real simulation: it eats, moves, hunts, has babies and dies. In the Lab you can change the climate (temperature, water, food) and watch on live charts how the animal populations react.
+Earth Explore lets you discover different ecosystems and see how they react to change, which you can do through the Lab feature. It also lets you explore each environment in a 3D world. You can learn more about the animals by clicking on them, and learn more about the environment as a whole by listening to the narrator on the introduction page.
 
 ## Features
 
